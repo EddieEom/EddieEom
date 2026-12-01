@@ -58,17 +58,18 @@
 <p><a href="https://github.com/EddieEom/VideoRentalSystem">소스코드 및 상세 기록</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/EddieEom/Java_Student-Management-System"><img src="https://raw.githubusercontent.com/EddieEom/Java_Student-Management-System/main/docs/screenshots/student-list.png" width="100%" alt="학생 검색과 목록 화면"/></a>
-<h3><a href="https://github.com/EddieEom/Java_Student-Management-System">Java 학생·과정 관리 시스템</a></h3>
-<p><strong>강의 기반 확장 프로젝트 · 웹 및 REST API</strong></p>
-<p>강의 소스를 바탕으로 학생과 교육과정 관리 기능을 확장했습니다.</p>
+<a href="https://github.com/EddieEom/Java_Student-Management-System#readme"><img src="https://raw.githubusercontent.com/EddieEom/Java_Student-Management-System/main/docs/screenshots/erp-courses.webp" width="100%" alt="학사정보시스템에서 과목명과 담당교수로 검색하고 과목을 수정·삭제하는 화면"/></a>
+<h3><a href="https://github.com/EddieEom/Java_Student-Management-System#readme">학생·과목 학사정보시스템</a></h3>
+<p><strong>수업 기반 확장 프로젝트 · Spring MVC 및 REST API</strong></p>
+<p>수업에서 배운 학생 관리 구조를 과목(Course) 모듈에 적용했습니다. 웹 화면과 REST API가 같은 서비스를 사용해 과목을 등록·조회·수정·삭제합니다.</p>
 <ul>
-<li>CRUD, 검색·정렬·페이징, 입력 검증</li>
-<li>Controller / Service / Repository 역할 분리</li>
-<li>SQL Server 연동 및 환경변수 연결 오류 확인</li>
+<li>과목명·담당교수 복합 검색, 정렬 조건을 유지하는 페이지 이동</li>
+<li>웹은 세션 쿠키로 로그인하고, REST API는 요청마다 API 키를 확인</li>
+<li>Swagger UI로 학생·과목 API를 문서화하고 JavaScript로 학생 관리 화면 구현</li>
 </ul>
-<p><code>Java 21</code> <code>Spring Boot</code> <code>JPA</code> <code>Thymeleaf</code> <code>SQL Server</code></p>
-<p><a href="https://github.com/EddieEom/Java_Student-Management-System">소스코드</a> · <a href="https://github.com/EddieEom/Java_Student-Management-System/tree/main/docs/screenshots">실행 화면</a></p>
+<p>로컬 시연 중 과목 목록에 삭제 버튼이 없는 점을 발견했습니다. 화면을 AI와 검토해 기존 삭제 기능을 목록에 연결하고 학생·과목 화면의 조작 방식을 통일했습니다.</p>
+<p><code>Java 21</code> <code>Spring Boot</code> <code>Spring Security</code> <code>JPA</code> <code>Thymeleaf</code> <code>SQL Server</code></p>
+<p><a href="https://github.com/EddieEom/Java_Student-Management-System#readme">구현 과정과 실행 화면</a> · <a href="https://github.com/EddieEom/Java_Student-Management-System#ai를-어떻게-활용했는가">AI 활용 기록</a></p>
 </td>
 </tr>
 </table>
@@ -223,7 +224,7 @@
 | :--- | :--- |
 | Languages | C# · Java · Python · SQL · JavaScript · TypeScript |
 | Desktop | .NET · WinForms · ADO.NET · ScottPlot · ClosedXML |
-| Backend | ASP.NET Core · Spring Boot · FastAPI · REST API · JWT |
+| Backend | ASP.NET Core · Spring Boot · Spring Security · FastAPI · REST API · JWT |
 | Database | SQL Server · PostgreSQL · EF Core · JPA · SQLAlchemy · 저장 프로시저 · 트랜잭션 |
 | Industrial Communication | TCP/IP · Modbus/TCP · MQTT · SignalR · MX Component |
 | Web & Mobile | Vue · Thymeleaf · Flutter (개인 실습 및 연동) |
