@@ -2,7 +2,7 @@
 
 **Junior Software Developer**
 
-제조 현장에서 설비를 운전했던 경험을 바탕으로 소프트웨어 개발을 공부하고 있습니다. 응용 프로그램, 백엔드, 데이터베이스, 설비 통신, AI 서비스 등 다양한 프로젝트를 진행하며 화면에서 입력한 정보가 시스템 내부에서 어떻게 처리되는지 익히고 있습니다.
+제조 현장과 소프트웨어를 잇는 개발자입니다.
 
 [Projects](#projects) · [Experience](#experience) · [Education](#education) · [Technical Skills](#technical-skills) · [Contact](#contact)
 
@@ -19,7 +19,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/EddieEom/MES-System"><img src="assets/screenshots/mes-hmi.jpg" width="100%" alt="프레스 공정 HMI 실행 화면"/></a>
 <h3><a href="https://github.com/EddieEom/MES-System">디지털 트윈 프레스 공정 제어</a></h3>
-<p><strong>졸업작품 · 교내 프로젝트 작품 경진대회 동상</strong></p>
+<p><strong>교내 캡스톤 프로젝트 작품 경진대회 동상</strong></p>
 <p>가상 설비 제어와 생산정보 수집·저장·조회를 연결한 MES 프로젝트입니다.</p>
 <ul>
 <li>HMI → 서버 → Gateway → PLC 시뮬레이터 제어</li>
@@ -32,7 +32,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/EddieEom/Temperature_ModBus"><img src="https://raw.githubusercontent.com/EddieEom/Temperature_ModBus/main/docs/images/monitoring/high-temperature-count.png" width="100%" alt="실장비 온도 그래프 및 고온 판정 화면"/></a>
 <h3><a href="https://github.com/EddieEom/Temperature_ModBus">SIG-5560 온도 모니터링</a></h3>
-<p><strong>개인 프로젝트 · 실장비 1대 시험</strong></p>
+<p><strong>개인 프로젝트 · 산업용 온도 센서 실장비 1대 시험</strong></p>
 <p>실제 온도 계측기의 데이터를 수집해 실시간 그래프, 알람 이력, 카카오톡 알림으로 연결했습니다.</p>
 <ul>
 <li>Modbus/TCP 기반 약 1초 주기 수집</li>
@@ -60,8 +60,8 @@
 <td width="50%" valign="top">
 <a href="https://github.com/EddieEom/Java_Student-Management-System#readme"><img src="https://raw.githubusercontent.com/EddieEom/Java_Student-Management-System/main/docs/screenshots/erp-courses.webp" width="100%" alt="학사정보시스템에서 과목명과 담당교수로 검색하고 과목을 수정·삭제하는 화면"/></a>
 <h3><a href="https://github.com/EddieEom/Java_Student-Management-System#readme">학생·과목 학사정보시스템</a></h3>
-<p><strong>수업 기반 확장 프로젝트 · Spring MVC 및 REST API</strong></p>
-<p>수업에서 배운 학생 관리 구조를 과목(Course) 모듈에 적용했습니다. 웹 화면과 REST API가 같은 서비스를 사용해 과목을 등록·조회·수정·삭제합니다.</p>
+<p><strong>Spring MVC 및 REST API</strong></p>
+<p>학생 관리 구조를 과목(Course) 모듈에 적용했습니다. 웹 화면과 REST API가 같은 서비스를 사용해 과목을 등록·조회·수정·삭제합니다.</p>
 <ul>
 <li>과목명·담당교수 복합 검색, 정렬 조건을 유지하는 페이지 이동</li>
 <li>웹은 세션 쿠키로 로그인하고, REST API는 요청마다 API 키를 확인</li>
@@ -180,17 +180,21 @@
 제조 현장 경력 **총 1년 1개월** (생산 직무)
 
 ### CJ제일제당 · 햇반공정파트
-**2024.05 – 2024.08 · 4개월**
+**2024.05 – 2024.08**
 
 - 햇반 용기 공급 및 쌀 충전 설비의 시작·정지 조작
-- 용기 투입 불량으로 정지한 설비의 걸림 제거, 담당자 조치 후 재가동
+- 용기 투입 불량으로 설비 정지 시 용기 걸림 제거
+- 설비 고장 시 담당자 조치 완료 후 설비 재가동
 
 ### LG이노텍 · 광학솔루션 Actuator 생산기술팀
-**2023.06 – 2024.02 · 9개월**
+**2023.06 – 2024.02**
 
-- 3조 2교대 자동화 설비 운전 및 알람 초동 조치
-- HMI 도포 조건 조정, 레시피 기준 확인, 시제품 생산 지원
-- 바코드 스캔 및 MES 공정 이관, LOT 전산 불일치 발견 및 담당자 확인 요청
+- 마그넷 부착 자동화 설비 운영 및 생산 상태·불량 발생 구간 확인
+- 자재 흡착·안착 오류 시 자재 정위치 조치, 알람 해제 및 설비 재가동
+- 반복 불량의 발생 구간과 증상을 설비 협력업체에 전달
+- HMI에서 에폭시 도포 조건 조정, 도포 중량의 레시피 기준 충족 여부 확인 및 MT 담당자에게 측정 결과 제출
+- 시제품 생산 기간에 엔지니어 지정 조건에 따른 도포 설정·시제품 생산
+- 바코드 스캔, 오븐 경화 작업 및 MES를 통한 다음 공정 이관
 
 ---
 
@@ -205,7 +209,7 @@
 
 **Awards & Courses**
 
-- 2026 교내 프로젝트 작품 경진대회 동상 — 디지털 트윈 연동 프레스 공정제어 PLC 프로그램
+- 2026 캡스톤 프로젝트 작품 경진대회 동상 — 디지털 트윈 연동 프레스 공정제어 PLC 프로그램
 
   
 - (디지털컨버전스)Java(자바)기반 웹융합 풀스택 개발자 과정 (2022.06 ~ 2022.12)
