@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 225" width="1000" height="225">
+  <title>Eddie Eom monogram with signal and movement lines</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#2B423A" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="223" rx="14" fill="#101C19" stroke="#2B423A" stroke-width="2"/>
+  <rect x="29" y="29" width="942" height="167" rx="8" fill="url(#grid)"/>
+  <path d="M199 113H249L278 83H327L353 138H410L448 113H536"
+        fill="none" stroke="#9AD5B7" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M536 113C584 113 596 71 650 71S722 157 783 157 852 113 918 113"
+        fill="none" stroke="#9AD5B7" stroke-width="3"/>
+  <path d="M536 113C582 113 610 151 651 151S720 74 781 74 855 113 918 113"
+        fill="none" stroke="#6EBB95" stroke-width="2"/>
+  <g fill="#101C19" stroke="#9AD5B7" stroke-width="3">
+    <circle cx="249" cy="113" r="6"/><circle cx="410" cy="138" r="6"/>
+    <circle cx="536" cy="113" r="7"/><circle cx="918" cy="113" r="6"/>
+  </g>
+  <rect x="54" y="53" width="145" height="119" rx="7" fill="#1A3029" stroke="#2B423A" stroke-width="2"/>
+  <g fill="none" stroke="#E5F4EB" stroke-width="6" stroke-linecap="square" stroke-linejoin="round">
+    <path d="M114 88H88V136H114M88 112H108"/>
+    <path d="M169 88H143V136H169M143 112H163"/>
+  </g>
+  <path d="M127 91V134" stroke="#6EBB95" stroke-width="2"/>
+</svg>

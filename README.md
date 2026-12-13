@@ -1,127 +1,51 @@
-<div align="center">
-<img src="assets/identity-banner.svg" width="100%" alt="Eddie Eom — Understand systems. Question intelligence. Create possibilities."/>
-<h1>EDDIE EOM · 엄유준</h1>
-<p><strong>Technology · Intelligence · Human Creativity</strong></p>
-<p><a href="#about">About</a> · <a href="#selected-work">Work</a> · <a href="#explorations">Explorations</a> · <a href="#how-i-work">Process</a> · <a href="#background">Background</a></p>
-<p><a href="PORTFOLIO.md">전체 기술 포트폴리오</a> · <a href="https://github.com/EddieEom/AI-Study-Notes">AI 탐구 노트</a></p>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/eddie-cover-dark.svg">
+  <img src="assets/eddie-cover-light.svg" alt="" width="100%">
+</picture>
 
----
+# Eddie Eom · 엄유준
 
-## About
+**무엇이 어떻게 움직이는지, 어디까지 맡길 수 있는지.**
 
-**기술을 통해 인간이 이해하고, 선택하고, 창작할 수 있는 범위를 넓히는 데 관심이 있습니다.**
+제조 현장에서 자동화 설비를 운전했고, 대학에서는 설비 신호가 서버와 DB를 거쳐 작업자 화면에 이르는 과정을 구현했습니다. 지금은 장비와 시스템을 운영하는 일에 관심을 두고, 별도로 AI에 어디까지 일을 맡길 수 있는지 글과 프로토타입으로 살펴봅니다. 춤과 음악은 리듬을 다루는 또 다른 작업입니다.
 
-기계과에서 출발해 제조 현장의 자동화 설비를 경험했고, 소프트웨어융합과에서 네트워크, 데이터베이스, 프로그래밍을 공부하고 있습니다. 산업 시스템에서 데이터가 흘러가는 방식부터 AI가 인간의 사고와 업무를 확장하는 방식까지 탐구합니다.
-
-특정 직함에 나를 한정하기보다 기술, 철학, 인간에 대한 이해와 창작을 연결하고 싶습니다. 이곳은 만든 것, 확인한 것, 아직 답을 찾지 못한 질문을 함께 기록하는 공간입니다.
-
-<table>
-<tr>
-<td width="50%" valign="top"><h3>01 / SYSTEMS</h3><strong>시스템의 작동 원리</strong><p>산업 설비, 자동화, 데이터 흐름, 네트워크와 IT 인프라를 이해하고 연결합니다.</p></td>
-<td width="50%" valign="top"><h3>02 / INTELLIGENCE</h3><strong>인간과 AI의 협업</strong><p>AI를 사고와 실행을 확장하는 도구로 활용하고, 역할·권한·책임의 경계를 탐구합니다.</p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3>03 / INQUIRY</h3><strong>지능과 인간에 관한 질문</strong><p>의식, 자아, 책임, 기술 발전이 인간의 자율성과 사회에 미치는 영향을 탐구합니다.</p></td>
-<td width="50%" valign="top"><h3>04 / CREATION</h3><strong>생각을 표현하는 방법</strong><p>춤, 음악, 글쓰기, AI 기반 콘텐츠를 통해 아이디어를 여러 형태로 표현합니다.</p></td>
-</tr>
-</table>
-
----
+[작업](#selected-work) · [실험](#experiments) · [탐구와 창작](#notes-and-creative-practice) · [기술 포트폴리오](PORTFOLIO.md)
 
 ## Selected Work
 
-구현과 검증 기록을 확인할 수 있는 대표 프로젝트입니다.
+### 디지털 트윈 프레스 공정 제어
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/EddieEom/MES-System"><img src="assets/screenshots/mes-hmi.jpg" width="100%" alt="프레스 공정 HMI 실행 화면"/></a>
-<h3><a href="https://github.com/EddieEom/MES-System">Digital Twin MES</a></h3>
-<p><strong>산업 설비 제어 · 데이터 연동</strong></p>
-<p>HMI, 서버, Gateway, PLC 시뮬레이터를 연결해 생산 정보를 수집하고 설비를 제어합니다. 화면·서버 로그·DB 기록을 대조했습니다.</p>
-<p>2026 캡스톤 프로젝트 작품 경진대회 동상</p>
-<p><a href="https://github.com/EddieEom/MES-System">개발 기록</a> · <a href="https://github.com/EddieEom/MES-System/blob/main/docs/media/hmi-gemini-demo.mp4">시연</a> · <a href="https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-reliability.md">통신 시험</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/EddieEom/Temperature_ModBus"><img src="https://raw.githubusercontent.com/EddieEom/Temperature_ModBus/main/docs/images/monitoring/high-temperature-count.png" width="100%" alt="실장비 온도 모니터링 화면"/></a>
-<h3><a href="https://github.com/EddieEom/Temperature_ModBus">Device Monitoring</a></h3>
-<p><strong>실장비 통신 · 운영 모니터링</strong></p>
-<p>SIG-5560 계측기의 온도를 Modbus/TCP로 수집해 그래프, 알람 이력, 카카오톡 알림으로 연결했습니다.</p>
-<p>개인 프로젝트 · 실제 장비 1대 시험</p>
-<p><a href="https://github.com/EddieEom/Temperature_ModBus">개발 기록</a> · <a href="https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/verification.md">검증 기록</a> · <a href="https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/troubleshooting.md">문제 해결</a></p>
-</td>
-</tr>
-</table>
+작업자가 HMI에서 가상 프레스를 조작하고 생산·검사 결과를 조회하는 캡스톤 프로젝트입니다. 제공받은 가상 설비 모델에 HMI, 서버, Gateway, PLC 시뮬레이터를 연결하고 생산 이력 저장을 구성했습니다.
 
-| 영역 | 프로젝트 |
-| :--- | :--- |
-| AI & Applications | [VIPA](docs/VIPA_README.md) · [MindBuilder](https://github.com/EddieEom/MindBuilder) · [Sadie](https://github.com/EddieEom/Sadie-backend) |
-| Web & Data | [CRIMAP INSIGHT](https://github.com/EddieEom/CRIMAP_INSIGHT) · [부산 공영주차장](https://github.com/EddieEom/Busan_Parking_Website) |
-| Business Software | [학사정보시스템](https://github.com/EddieEom/Java_Student-Management-System) · [비디오 대여 관리](https://github.com/EddieEom/VideoRentalSystem) |
-| Fundamentals | [WinForms MDI 메모장](https://github.com/EddieEom/csharp-winforms-mdi-notepad) |
+생산 수량이 올라가면 화면, 서버 로그, DB에서 같은 제품을 찾아 대조했습니다. 가상 공정이 멈췄을 때는 MQTT 발행 시간을 나눠 측정했고, 매 이벤트마다 프로세스를 띄우던 방식을 바꾼 뒤 같은 조건으로 다시 실행했습니다. 별도 단절 복구 시험은 브로커에서 Gateway 수신부까지 진행했습니다. **교내 캡스톤 경진대회 동상.**
 
-[전체 프로젝트 이미지, 기술 스택, 담당 범위 및 검증 기록 →](PORTFOLIO.md)
+[저장소](https://github.com/EddieEom/MES-System) · [시연](https://github.com/EddieEom/MES-System/blob/main/docs/media/hmi-gemini-demo.mp4) · [MQTT 시험 기록](https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-reliability.md)
 
----
+### SIG-5560 온도 모니터링
 
-## Explorations
+온도 계측기의 값을 Modbus/TCP로 읽어 WinForms 그래프와 알람 이력에 표시하는 개인 프로젝트입니다. 계측기 연결, 온도 수집, 고온 판정, SQL Server 기록, 카카오톡 알림을 연결했습니다. 실장비 한 대에서 고온 알람 세 건의 발생·확인·복귀와 발송 결과를 화면, DB, 수신 메시지에서 대조했습니다.
 
-### AI Systems — Human decides, AI assists
+[저장소](https://github.com/EddieEom/Temperature_ModBus) · [실장비 시험](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/verification.md) · [문제 해결 기록](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/troubleshooting.md)
 
-AI가 답변을 생성하는 것을 넘어, 목표에 따라 역할을 나누고 업무를 실행하는 시스템을 탐구합니다. 로컬 기반 AI 에이전트의 업무 분담, 실행 권한, 검수 및 인간의 승인 구조를 개인 프로젝트로 실험하고 있습니다. 아직 완성된 서비스는 아닙니다.
+[VIPA 영어 학습 앱 팀 작업](docs/VIPA_README.md)과 그 밖의 프로젝트는 [기술 포트폴리오](PORTFOLIO.md)에 정리했습니다.
 
-### MindBuilder — Questions before answers
+## Experiments
 
-[MindBuilder](https://github.com/EddieEom/MindBuilder)는 질문과 사용자 기록을 통해 사고 구조를 살펴보고 다음 행동을 정리하려는 프로토타입입니다. 답을 대신 내려주는 것보다 스스로 생각하고 선택하도록 돕는 AI의 가능성에 관심이 있습니다.
+- **[MindBuilder](https://github.com/EddieEom/MindBuilder) · 프로토타입.** 사용자가 남긴 기록을 바탕으로 다음 질문과 행동을 제안합니다. 화면 일부는 고정 테스트 데이터를 사용하며, 분석 기준과 전체 흐름은 추가 검증이 필요합니다.
+- **로컬 AI 에이전트 · 실험 중.** 사람이 실행 시점을 정하고 업무 결과를 검수하는 구성을 살펴봅니다. 업무 배정, 실행 권한, 결과 승인에서 사람이 맡을 일을 구체화하는 실험입니다. [Paperclip 포크](https://github.com/EddieEom/paperclip) · [Office 포크](https://github.com/EddieEom/paperclip-office)
 
-### AI Study Notes — Intelligence & human agency
+## Notes and Creative Practice
 
-| 공개 노트 | 탐구하는 질문 |
-| :--- | :--- |
-| [자아와 의식, 그리고 책임](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/consciousness-self-and-responsibility.md) | AI가 이해하는 것처럼 행동하는 것과 실제 경험하는 것은 같은가? |
-| [지능이 지능을 만드는 시대](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/recursive-self-improvement-and-civilization.md) | 재귀적 자기 개선이 성립한다면 인간의 자율성, 경제와 권력은 어떻게 달라질까? |
+**[AI Study Notes](https://github.com/EddieEom/AI-Study-Notes)**에는 AI에 관한 질문과 가설을 기록합니다. [이해하는 듯한 답변과 주관적 경험을 구별할 수 있을까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/consciousness-self-and-responsibility.md) [AI가 더 나은 AI를 만드는 과정이 반복된다면 인간의 통제권과 선택권은 어떻게 바뀔까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/recursive-self-improvement-and-civilization.md)
 
-[전체 탐구 노트 →](https://github.com/EddieEom/AI-Study-Notes)
+춤에서는 같은 비트에 움직임을 달리 얹어 봅니다. 음악을 만들 때는 가사를 고치고, 보컬의 음역과 프레이징을 바꿔 들어 봅니다. 글과 영상에서는 질문을 인물의 선택이나 장면으로 옮겨 봅니다. 생성형 AI로 비교할 수 있는 초안을 만들고, 어떤 표현을 남길지는 직접 정합니다.
 
-검증된 과학 연구나 미래에 대한 확정적 예측이 아닌 개인 사고 기록입니다. 사실과 가설, 사고실험과 판단을 구분하며 새로운 근거에 따라 생각을 수정합니다.
+## Working With AI
 
-### Creative Practice
-
-춤에서는 움직임을, 음악에서는 리듬과 소리를, 글쓰기에서는 생각과 질문을 탐구합니다. AI를 활용한 영상·음악·스토리 제작은 상상한 것을 실제 표현물로 옮기는 또 하나의 실험입니다.
-
----
-
-## How I Work
-
-**Question → Design → Build → Verify → Document**
-
-| 단계 | 작업 방식 |
-| :--- | :--- |
-| Question | 해결하려는 문제와 목적을 정의합니다. |
-| Design | 화면, 데이터 흐름, 구성 요소와 역할을 설계합니다. |
-| Build | 기술 문서 및 AI의 코드 생성·수정 지원을 활용해 구현합니다. |
-| Verify | 직접 실행하며 화면, 서버 로그, DB 또는 장비 결과를 확인합니다. |
-| Document | 담당 범위, 검증 조건, 시행착오, 확인하지 못한 부분을 기록합니다. |
-
-AI는 생각과 실행을 확장하는 도구입니다. 무엇을 만들고 왜 만드는지, 어떤 결과를 수용할지에 대한 선택과 책임은 인간에게 있다고 생각합니다. AI의 지원 범위와 내가 수행한 범위를 구분하고, 생성된 결과와 확인된 결과를 동일하게 취급하지 않으려 합니다.
-
----
+기능을 기획할 때 화면과 데이터 흐름을 먼저 정합니다. AI에는 구현 방법의 초안, 메서드 작성, 디버깅 후보를 요청합니다. 적용 여부는 실행 결과를 보고 판단합니다. MES의 MQTT 작업처럼 AI가 수정 코드와 시험 작성에 관여한 경우에는 [도움을 받은 범위와 실행 조건](https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-reliability.md#llm-활용과-본인-역할)도 기록합니다.
 
 ## Background
 
-| 경험 | 내용 |
-| :--- | :--- |
-| Manufacturing | LG이노텍 광학솔루션 생산기술팀 · CJ제일제당 햇반공정파트 / 생산 직무 총 1년 1개월 |
-| Education | 한국폴리텍대학 부산캠퍼스 소프트웨어융합과 / 2027년 2월 졸업 예정 · 누적 학점 4.02 / 4.5 |
-| Foundation | 기계과 졸업 · Java 웹융합 교육 · FA 시퀀스 제어 및 네트워크 실습 |
-| Recognition | 2026 캡스톤 프로젝트 작품 경진대회 동상 |
+기계과에서 출발해 LG이노텍과 CJ제일제당에서 생산 설비를 운전했습니다. 한국폴리텍대학 부산캠퍼스 소프트웨어융합과에서 설비 통신, 데이터베이스, 네트워크를 공부했습니다. 지금은 설비와 IT 인프라의 상태를 관찰하고, 기록을 바탕으로 이상 원인을 찾는 운영 업무에 관심이 있습니다.
 
-프로젝트와 실습에서 접한 기술: C# · Java · Python · SQL · PLC · Modbus/TCP · MQTT · Linux/WSL · SSH · Docker · LLM API · MCP. 상세 기술 스택과 경력은 [기술 포트폴리오](PORTFOLIO.md)에 정리했습니다.
-
----
-
-<div align="center">
-<p><strong>Understand systems. Question intelligence. Create possibilities.</strong></p>
-<p><a href="https://github.com/EddieEom">GitHub</a> · <a href="mailto:pom159753@gmail.com">Email</a> · <a href="PORTFOLIO.md">Portfolio</a></p>
-</div>
+[경력·학력·수상 및 전체 기술 포트폴리오](PORTFOLIO.md)
