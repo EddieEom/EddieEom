@@ -1,14 +1,6 @@
-<div align="center">
-  <img src="assets/identity-banner.svg" width="100%" alt="Eddie Eom — Understand systems. Question intelligence. Create possibilities." />
+<img src="assets/eddie-systems.svg" width="100%" alt="Eddie Eom — Systems, Automation, AI">
 
-  <h1>엄유준 · Yoojun Eom</h1>
-
-  <p><strong>Software · Industrial Systems · AI</strong></p>
-  <p>
-    <a href="PORTFOLIO.md">Portfolio</a> ·
-    <a href="https://github.com/EddieEom/AI-Study-Notes">AI Study Notes</a>
-  </p>
-</div>
+<p align="center"><strong>엄유준 · Yoojun Eom</strong>　 /　 <a href="PORTFOLIO.md">Portfolio ↗</a>　 /　 <a href="https://github.com/EddieEom/AI-Study-Notes">AI Study Notes ↗</a></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
@@ -19,46 +11,50 @@
   <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
 </p>
 
-공장에서 설비를 운전할 때는 다음 공정으로 넘길 수량과 전산 기록을 맞춰 봤습니다. 대학에서 생산 관리 화면을 만들면서는 그 숫자가 만들어지는 과정을 따라가 봤습니다. **제품 하나가 화면의 숫자 1이 되기까지, 어떤 기록이 남을까?**
+**제품 하나가 화면의 숫자 1이 되기까지, 어떤 기록이 남을까?**
 
-지금은 설비와 IT 인프라가 어떻게 돌아가는지, 그중 어떤 일을 AI에 맡길 수 있을지 탐구합니다.
+공장에서 설비를 운전할 때는 다음 공정으로 넘길 수량과 전산 기록을 맞춰 봤습니다. 대학에서는 생산 관리 화면을 만들며 제품 하나를 골라 설비 신호부터 서버 로그, DB까지 따라가 봤습니다. 지금은 설비와 IT 인프라 운영, AI를 활용한 업무 자동화에 관심이 있습니다.
 
 ## Selected work
 
-### [Digital Twin MES](https://github.com/EddieEom/MES-System)　·　가상 프레스가 멈춘 이유
+<p align="center">
+<a href="https://github.com/EddieEom/MES-System"><img src="assets/press.svg" width="49%" alt="Digital Twin MES · 가상 프레스 제어"></a>
+<a href="https://github.com/EddieEom/Temperature_ModBus"><img src="assets/sensor.svg" width="49%" alt="Temperature Monitor · 알람 확인 후 19초 뒤 정상 복귀"></a>
+</p>
+<p align="center">
+<a href="https://github.com/EddieEom/MES-System/blob/main/docs/media/hmi-gemini-demo.mp4"><img src="assets/screenshots/mes-hmi.jpg" width="49%" alt="프레스 생산 관리 화면 · 시연 영상 열기"></a>
+<a href="https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/verification.md"><img src="https://raw.githubusercontent.com/EddieEom/Temperature_ModBus/main/docs/images/monitoring/high-temperature-count.png" width="49%" alt="SIG-5560 실시간 온도 그래프 · 실장비 시험 기록 열기"></a>
+</p>
 
-처음엔 PLC 갱신 주기를 의심했습니다. 주기를 바꿔도 같은 구간에서 멈추길래, 생산 이벤트를 보내는 코드에 시간을 찍어 봤습니다. 메시지 한 건마다 외부 프로그램을 실행하고 종료를 기다리고 있었습니다.
+**[Digital Twin MES](https://github.com/EddieEom/MES-System)　·　가상 프레스가 멈춘 이유**
 
-발행 프로세스 하나를 계속 쓰도록 바꾸자 **같은 조건에서 멈추던 구간을 통과했습니다.**
+제공받은 가상 설비에 HMI, 서버, Gateway, PLC 시뮬레이터를 연결했습니다. 공정이 자꾸 같은 구간에서 멈춰 PLC 갱신 주기를 바꿔 봤지만 증상은 같았습니다. MQTT 발행 시간을 재 보니 메시지마다 외부 프로그램이 끝나기를 기다리고 있었습니다. 발행 프로세스를 재사용하자 같은 조건에서 그 구간을 통과했습니다.
 
-- **담당**　제공받은 가상 설비에 HMI·서버·Gateway·PLC 시뮬레이터 연동, 생산 이력 저장과 조회
-- **결과**　2026 교내 캡스톤 프로젝트 경진대회 동상
+🏅 교내 캡스톤 경진대회 동상　 [시연 영상](https://github.com/EddieEom/MES-System/blob/main/docs/media/hmi-gemini-demo.mp4) · [MQTT 복구 시험](https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-reliability.md)
 
-[시연 영상](https://github.com/EddieEom/MES-System/blob/main/docs/media/hmi-gemini-demo.mp4)　 [MQTT 단절·복구 시험](https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-reliability.md)
+**[Temperature Monitor](https://github.com/EddieEom/Temperature_ModBus)　·　알람 확인과 정상 복귀 사이의 19초**
 
-### [Temperature Monitor](https://github.com/EddieEom/Temperature_ModBus)　·　알람 확인과 정상 복귀 사이의 19초
+19번 알람에서 작업자가 확인을 누른 시각은 `16:08:00`, 온도가 복귀 조건을 충족한 시각은 `16:08:19`였습니다. 두 시각을 따로 저장해 작업자의 대응과 장비 상태를 각각 확인할 수 있게 했습니다.
 
-고온 알람을 확인하면 바로 정상으로 표시해도 될까요? 19번 알람의 기록을 보면 작업자는 `16:08:00`에 확인을 눌렀고, 온도는 `16:08:19`에 복귀 조건을 충족했습니다. 두 시각을 따로 저장해 작업자의 대응과 장비 상태를 각각 확인할 수 있게 했습니다.
-
-- **구현**　SIG-5560 계측기에서 Modbus/TCP로 온도를 읽어 실시간 그래프, SQL 이력, 카카오톡 알림 연결
-- **검증**　계측기 한 대에서 고온 알람 세 건의 발생 시각과 온도를 화면·DB·수신 메시지에서 대조
-
-[실장비 시험 기록](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/verification.md)　 [문제 해결 과정](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/troubleshooting.md)
+SIG-5560 한 대에서 알람 세 건 대조　 [실장비 기록](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/verification.md) · [문제 해결 과정](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/troubleshooting.md)
 
 ## AI experiments
 
-**AI가 다음 행동을 추천하려면 어떤 기록을 먼저 보여줘야 할까?**  
-[MindBuilder](https://github.com/EddieEom/MindBuilder)에서 사용자 답변을 저장하고, 규칙으로 정리한 정보를 언어 모델에 전달하는 흐름을 설계했습니다. 일부 화면에 테스트 데이터를 쓰는 개인 프로토타입입니다.
+<p align="center">
+<a href="https://github.com/EddieEom/MindBuilder"><img src="assets/mind.svg" width="49%" alt="MindBuilder · 사용자 기록에서 AI 추천까지"></a>
+<a href="https://github.com/EddieEom/paperclip"><img src="assets/agents.svg" width="49%" alt="로컬 에이전트 실험 · 업무 배정, 검토, 승인"></a>
+</p>
 
-**어디까지 자동으로 실행하고, 어디서 내 승인을 받아야 할까?**  
-[Paperclip](https://github.com/EddieEom/paperclip)과 [Paperclip Office](https://github.com/EddieEom/paperclip-office)를 로컬에서 연결해 에이전트에게 일을 배정하고 실행 권한을 나누는 방식을 실험하고 있습니다.
+- **[MindBuilder](https://github.com/EddieEom/MindBuilder) · 프로토타입**　AI가 다음 행동을 추천할 때 어떤 기록을 참고해야 할까? 사용자 답변을 규칙에 따라 정리한 뒤 언어 모델에 전달하는 흐름을 설계했습니다. 일부 화면에는 테스트 데이터를 씁니다.
+- **[Local Agents](https://github.com/EddieEom/paperclip) · 실험 중**　어떤 일은 바로 실행하고 어떤 일은 내 승인을 기다려야 할까? Paperclip과 [Paperclip Office](https://github.com/EddieEom/paperclip-office)를 로컬에서 연결해 업무를 배정하고 권한을 나누는 방식을 실험합니다.
 
-제 작업에서도 이 경계를 정합니다. MES에서는 증상과 로그를 바탕으로 AI가 제안한 수정 코드를 적용하고, 직접 같은 조건에서 다시 실행했습니다. [AI의 기여와 시험 범위](https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-reliability.md#llm-활용과-본인-역할)를 함께 기록했습니다.
+MES 작업에서는 AI에 증상과 로그를 전달하고, 제안받은 코드를 적용한 뒤 같은 조건에서 직접 다시 실행했습니다. [AI의 기여와 검증 범위 ↗](https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-reliability.md#llm-활용과-본인-역할)
 
 ## Writing
 
-- [AI가 이해하는 것처럼 답한다면, 실제로 이해했다고 볼 수 있을까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/consciousness-self-and-responsibility.md)
-- [AI가 더 나은 AI를 만들게 되면, 누가 기술의 방향을 결정할까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/recursive-self-improvement-and-civilization.md)
+> [AI가 이해하는 것처럼 답한다면, 실제로 이해했다고 볼 수 있을까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/consciousness-self-and-responsibility.md)
+>
+> [AI가 더 나은 AI를 만들게 되면, 누가 기술의 방향을 결정할까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/recursive-self-improvement-and-civilization.md)
 
 ---
 

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
+<title>Temperature Monitor · Modbus/TCP  /  SQL Server</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#0b1325"/><stop offset="1" stop-color="#0a4347"/></linearGradient>
+<pattern id="dot" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#63f2d0" opacity=".25"/></pattern>
+</defs>
+<rect width="640" height="320" rx="22" fill="url(#bg)"/>
+<rect width="640" height="320" rx="22" fill="url(#dot)"/>
+<rect x="76" y="40" width="488" height="142" rx="16" fill="#071f2e" stroke="#2a716f" stroke-width="2"/>
+<path d="M112 111H528" stroke="#315466" stroke-width="6"/>
+<path d="M112 111H528" stroke="#49e7c6" stroke-width="5" stroke-dasharray="8 7"/>
+<g fill="#5ffadb"><circle cx="112" cy="111" r="10"/><circle cx="528" cy="111" r="10"/></g>
+<g font-family="monospace" font-size="23" fill="#b1fff1"><text x="100" y="81">16:08:00</text><text x="428" y="81">16:08:19</text></g>
+<rect x="247" y="73" width="146" height="75" rx="15" fill="#0e393e" stroke="#40ecd0"/>
+<text x="320" y="127" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" font-weight="bold" fill="#60ffda">19 s</text>
+<g font-family="monospace" font-size="20" fill="#a7d5d9"><text x="100" y="155">ACK</text><text x="455" y="155">NORMAL</text></g>
+<text x="32" y="247" font-family="Arial, sans-serif" font-size="43" font-weight="bold" letter-spacing="-1.5" fill="white">Temperature Monitor</text>
+<text x="34" y="287" font-family="monospace" font-size="23" fill="#63f2d0">Modbus/TCP  /  SQL Server</text>
+</svg>
