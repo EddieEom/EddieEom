@@ -19,7 +19,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/EddieEom/MES-System"><img src="assets/screenshots/mes-hmi.jpg" width="100%" alt="프레스 공정 HMI 실행 화면"/></a>
 <h3><a href="https://github.com/EddieEom/MES-System">디지털 트윈 프레스 공정 제어</a></h3>
-<p><strong>교내 캡스톤 프로젝트 작품 경진대회 동상</strong></p>
+<p><strong>2026 캡스톤 프로젝트 작품 경진대회 동상</strong></p>
 <p>가상 설비 제어와 생산정보 수집·저장·조회를 연결한 MES 프로젝트입니다.</p>
 <ul>
 <li>HMI → 서버 → Gateway → PLC 시뮬레이터 제어</li>
