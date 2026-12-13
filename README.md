@@ -1,11 +1,13 @@
-<img src="assets/busan-lab.svg" width="100%" alt="Eddie Eom · 부산 야경과 설비 모니터 — Systems, Automation, AI">
+<img src="assets/busan-night.svg" width="100%" alt="Eddie Eom · 부산 야경과 설비 모니터, 흰 강아지 — Systems, Automation, AI">
 
 <p align="center"><strong>엄유준 · Yoojun Eom</strong></p>
-<p align="center"><a href="PORTFOLIO.md">Portfolio ↗</a>　 ·　 <a href="#projects">Projects</a>　 ·　 <a href="#ai-lab">AI Lab</a>　 ·　 <a href="https://github.com/EddieEom/AI-Study-Notes">Study Notes ↗</a></p>
+<p align="center"><a href="PORTFOLIO.md">Portfolio ↗</a>　 ·　 <a href="#projects">Projects</a>　 ·　 <a href="#ai-lab">AI Lab</a>　 ·　 <a href="#field-notes">Field Notes</a></p>
 
-**제품 하나가 화면의 숫자 1이 되기까지, 어떤 기록이 남을까?**
+### 제품 하나가 화면의 숫자 1이 되기까지, 어떤 기록이 남을까?
 
 공장에서 설비를 운전할 때는 다음 공정에 넘길 수량과 전산 기록을 맞춰 봤습니다. 대학에서 생산 관리 화면을 만들고 나서는 제품 하나를 골라 설비 신호, 서버 로그, DB에 남은 기록을 따라가 봤습니다.
+
+<a href="https://github.com/EddieEom/MES-System"><img src="assets/mes-flow.svg" width="100%" alt="가상 프레스 생산 이벤트 수집 경로 · Gemini → MQTT → Gateway → API → SQL Server"></a>
 
 요즘은 설비와 IT 인프라 운영에 관심이 있습니다. 개인 작업에서는 AI에 일을 맡길 때 **어떤 정보를 주고, 어느 단계에서 직접 확인할지** 실험합니다.
 
@@ -26,7 +28,7 @@
 </p>
 
 <details>
-<summary><strong>Digital Twin MES</strong>　가상 프레스가 늘 같은 지점에서 멈춘 이유</summary>
+<summary><strong>Digital Twin MES</strong>　가상 프레스가 같은 지점에서 멈춘 이유</summary>
 
 <a href="https://github.com/EddieEom/MES-System/blob/main/docs/media/hmi-gemini-demo.mp4"><img src="assets/screenshots/mes-hmi.jpg" width="100%" alt="프레스 생산 관리 화면 · 시연 영상 열기"></a>
 
@@ -65,6 +67,8 @@ AI가 내게 다음 행동을 추천한다면 어떤 기록을 먼저 읽어야 
 AI가 제안한 일을 실제로 실행하려면 어디서 내 승인을 받아야 할까요? Paperclip과 [Paperclip Office](https://github.com/EddieEom/paperclip-office)를 로컬에서 연결해 업무를 배정하고 실행 권한을 나누는 방식을 실험합니다.
 
 ## Field Notes
+
+<a href="https://github.com/EddieEom/AI-Study-Notes"><img src="assets/notes-wave.svg" width="100%" alt="AI Study Notes · 의식과 자아, 지능과 책임에 관한 글 모음"></a>
 
 > [AI가 이해하는 것처럼 답한다면, 실제로 이해했다고 볼 수 있을까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/consciousness-self-and-responsibility.md)
 >
