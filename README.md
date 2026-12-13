@@ -1,6 +1,23 @@
-<img src="assets/eddie-systems.svg" width="100%" alt="Eddie Eom — Systems, Automation, AI">
+<div align="center">
+  <img src="assets/identity-banner.svg" width="100%" alt="Eddie Eom — Understand systems. Question intelligence. Create possibilities." />
 
-**엄유준 · Yoojun Eom**　 [기술 포트폴리오](PORTFOLIO.md)　 [AI Study Notes](https://github.com/EddieEom/AI-Study-Notes)
+  <h1>엄유준 · Yoojun Eom</h1>
+
+  <p><strong>Software · Industrial Systems · AI</strong></p>
+  <p>
+    <a href="PORTFOLIO.md">Portfolio</a> ·
+    <a href="https://github.com/EddieEom/AI-Study-Notes">AI Study Notes</a>
+  </p>
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
+</p>
 
 공장에서 설비를 운전할 때는 다음 공정으로 넘길 수량과 전산 기록을 맞춰 봤습니다. 대학에서 생산 관리 화면을 만들면서는 그 숫자가 만들어지는 과정을 따라가 봤습니다. **제품 하나가 화면의 숫자 1이 되기까지, 어떤 기록이 남을까?**
 
