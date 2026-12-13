@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="216" viewBox="0 0 1080 216">
+  <title>AI Study Notes · Intelligence  /  Agency  /  Ethics</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0a1024"/><stop offset=".45" stop-color="#131b37"/><stop offset="1" stop-color="#522962"/></linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.3" fill="#ef99d9" opacity=".35"/></pattern>
+  </defs>
+  <rect width="1080" height="216" rx="19" fill="url(#bg)"/>
+  <rect x="675" width="405" height="216" rx="19" fill="url(#grid)"/>
+  <path d="M48 43h54" stroke="#ef99d9" stroke-width="6"/>
+  <text x="45" y="117" font-family="Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2" fill="#f7f8ff">AI Study Notes</text>
+  <text x="48" y="172" font-family="monospace" font-size="25" fill="#ef99d9">Intelligence  /  Agency  /  Ethics</text>
+  <g transform="translate(882 108)" fill="none" stroke="#ef99d9">
+    <circle r="97" opacity=".28" stroke-dasharray="3 7" stroke-width="3"/>
+    <path d="M0 48Q-42 26-78 39V-45Q-40-54 0-32Q40-54 78-45V39Q42 26 0 48V-32M-55-20L-24-13M-55 0L-24 7M55-20L24-13M55 0L24 7" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

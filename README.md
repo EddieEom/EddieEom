@@ -22,6 +22,20 @@
 
 ## Projects
 
+<details>
+<summary><strong>Project index</strong>　분야별 저장소와 사용 가이드 보기</summary>
+
+| 분야 | 프로젝트 |
+| --- | --- |
+| 설비 제어·모니터링 | [Digital Twin MES](https://github.com/EddieEom/MES-System) · [Temperature Monitor](https://github.com/EddieEom/Temperature_ModBus) |
+| 공공데이터 | [Busan Parking](https://github.com/EddieEom/Busan_Parking_Website) · [CRIMAP Insight](https://github.com/EddieEom/CRIMAP_INSIGHT) |
+| 업무·데스크톱 | [Campus Manager](https://github.com/EddieEom/Java_Student-Management-System) · [Video Rental](https://github.com/EddieEom/VideoRentalSystem) · [MDI Notepad](https://github.com/EddieEom/csharp-winforms-mdi-notepad) |
+| AI 앱과 서버 | [MindBuilder](https://github.com/EddieEom/MindBuilder) · [Sadie Mobile](https://github.com/EddieEom/Sadie_frontend) · [Sadie API](https://github.com/EddieEom/Sadie-backend) |
+| 로컬 에이전트 실험 · 포크 | [Paperclip](https://github.com/EddieEom/paperclip) · [Paperclip Office](https://github.com/EddieEom/paperclip-office) |
+| 사고 기록 | [AI Study Notes](https://github.com/EddieEom/AI-Study-Notes) |
+
+</details>
+
 <p align="center">
 <a href="https://github.com/EddieEom/MES-System"><img src="assets/press.svg" width="49%" alt="Digital Twin MES · 가상 프레스 제어"></a>
 <a href="https://github.com/EddieEom/Temperature_ModBus"><img src="assets/sensor.svg" width="49%" alt="Temperature Monitor · 알람 확인 후 19초 뒤 정상 복귀"></a>
