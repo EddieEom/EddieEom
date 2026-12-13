@@ -36,7 +36,10 @@
 
 ## Notes and Creative Practice
 
-**[AI Study Notes](https://github.com/EddieEom/AI-Study-Notes)**에는 AI에 관한 질문과 가설을 기록합니다. [이해하는 듯한 답변과 주관적 경험을 구별할 수 있을까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/consciousness-self-and-responsibility.md) [AI가 더 나은 AI를 만드는 과정이 반복된다면 인간의 통제권과 선택권은 어떻게 바뀔까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/recursive-self-improvement-and-civilization.md)
+[AI Study Notes](https://github.com/EddieEom/AI-Study-Notes)에 AI에 관한 질문과 가설을 기록합니다.
+
+- [이해하는 듯한 답변과 주관적 경험을 구별할 수 있을까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/consciousness-self-and-responsibility.md)
+- [AI가 더 나은 AI를 만드는 과정이 반복된다면 인간의 통제권과 선택권은 어떻게 바뀔까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/recursive-self-improvement-and-civilization.md)
 
 춤에서는 같은 비트에 움직임을 달리 얹어 봅니다. 음악을 만들 때는 가사를 고치고, 보컬의 음역과 프레이징을 바꿔 들어 봅니다. 글과 영상에서는 질문을 인물의 선택이나 장면으로 옮겨 봅니다. 생성형 AI로 비교할 수 있는 초안을 만들고, 어떤 표현을 남길지는 직접 정합니다.
 
