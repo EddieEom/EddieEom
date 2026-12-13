@@ -1,18 +1,40 @@
-# 엄유준 | Yoojun Eom
+<div align="center">
+  <img src="assets/profile-banner.svg" width="100%" alt="Eddie Eom | Software · Industrial Systems · AI" />
+  <h1>엄유준 · Yoojun Eom</h1>
+  <p><strong>Junior Software Developer</strong></p>
+  <p>제조 현장의 경험을 바탕으로 설비, 데이터, 소프트웨어를 연결합니다.</p>
+  <p>
+    <a href="#projects">Projects</a> &nbsp;·&nbsp;
+    <a href="#experience">Experience</a> &nbsp;·&nbsp;
+    <a href="#education">Education</a> &nbsp;·&nbsp;
+    <a href="#technical-skills">Skills</a> &nbsp;·&nbsp;
+    <a href="#contact">Contact</a>
+  </p>
+</div>
 
-**Junior Software Developer**
+---
 
-제조 현장과 소프트웨어를 잇는 개발자입니다.
+## At a Glance
 
-[Projects](#projects) · [Experience](#experience) · [Education](#education) · [Technical Skills](#technical-skills) · [Contact](#contact)
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><h3>01 / FIELD</h3><strong>1년 1개월</strong><br/>제조 현장 경력<br/>LG이노텍 · CJ제일제당</td>
+<td width="33%" align="center" valign="top"><h3>02 / EDUCATION</h3><strong>4.02 / 4.5</strong><br/>소프트웨어융합과 누적 학점<br/>한국폴리텍대학 부산캠퍼스</td>
+<td width="33%" align="center" valign="top"><h3>03 / AWARD</h3><strong>2026 동상</strong><br/>캡스톤 프로젝트 경진대회<br/>디지털 트윈 PLC 제어</td>
+</tr>
+</table>
+
+> 설비 운전에서 데이터 수집, 서버 연동, 화면 구현까지. 프로젝트별 구현 과정과 실제 검증 기록을 함께 공개합니다.
 
 ---
 
 ## Projects
 
-프로젝트 이미지 또는 제목을 클릭하면 소스코드와 상세 개발 기록을 확인할 수 있습니다.
+프로젝트 이미지 또는 제목을 클릭하면 소스코드와 상세 개발 기록을 확인할 수 있습니다. 대표 프로젝트는 먼저 펼쳐 두었으며, 나머지 프로젝트는 분야별로 열어 볼 수 있습니다.
 
-### 01 — Industrial & Desktop Applications
+### 01 / Featured Projects
+
+산업 설비 제어와 실장비 데이터 모니터링
 
 <table>
 <tr>
@@ -43,6 +65,11 @@
 <p><a href="https://github.com/EddieEom/Temperature_ModBus">소스코드</a> · <a href="https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/verification.md">실장비 시험</a> · <a href="https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/troubleshooting.md">문제 해결 기록</a></p>
 </td>
 </tr>
+</table>
+
+### 02 / Desktop & Business Applications
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/EddieEom/VideoRentalSystem"><img src="assets/screenshots/video-rental.jpg" width="100%" alt="비디오 대여 관리 프로그램"/></a>
@@ -74,7 +101,11 @@
 </tr>
 </table>
 
-### 02 — Web & Data Applications
+### 03 / Web & Data Applications
+
+<details>
+<summary><strong>CRIMAP INSIGHT · 부산 공영주차장 웹</strong> — 프로젝트 보기</summary>
+
 
 <table>
 <tr>
@@ -107,7 +138,13 @@
 </tr>
 </table>
 
-### 03 — Mobile & AI Applications
+</details>
+
+### 04 / Mobile & AI Applications
+
+<details>
+<summary><strong>VIPA · MindBuilder · Sadie</strong> — 프로젝트 보기</summary>
+
 
 <table>
 <tr>
@@ -155,7 +192,13 @@
 </tr>
 </table>
 
-### 04 — Learning Projects & Notes
+</details>
+
+### 05 / Learning Projects & Notes
+
+<details>
+<summary><strong>WinForms MDI 메모장 · AI Study Notes</strong> — 프로젝트 보기</summary>
+
 
 <table>
 <tr>
@@ -173,9 +216,13 @@
 </tr>
 </table>
 
+</details>
+
 ---
 
 ## Experience
+
+**Manufacturing & Equipment Operations**
 
 제조 현장 경력 **총 1년 1개월** (생산 직무)
 
@@ -221,6 +268,8 @@
 ---
 
 ## Technical Skills
+
+**Technology Map**
 
 프로젝트와 실습에서 사용한 기술을 역할별로 정리했습니다.
 

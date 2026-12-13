@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Eddie Eom — Software, Industrial Systems, AI</title>
+<desc id="desc">Dark navy portfolio banner with teal circuit-inspired linework.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#192f43"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42d8bd"/><stop offset="1" stop-color="#6c9fe9"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#9cbbc9" stroke-opacity=".075"/></pattern>
+</defs>
+<rect x="0" y="0" width="1200" height="310" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="308" rx="17" fill="url(#grid)" stroke="#527183" stroke-opacity=".5"/>
+<rect x="55" y="52" width="62" height="5" rx="2.5" fill="url(#accent)"/>
+<text x="55" y="86" fill="#75dcca" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="4">PERSONAL PORTFOLIO</text>
+<text x="51" y="166" fill="#f1f6fa" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-2">EDDIE EOM</text>
+<text x="56" y="209" fill="#c3d4e3" font-family="Arial, Helvetica, sans-serif" font-size="25" letter-spacing="1">Software · Industrial Systems · AI</text>
+<path d="M56 247H660" stroke="#668498" stroke-opacity=".55"/>
+<text x="56" y="274" fill="#a2b8c9" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">BUILD  /  CONNECT  /  VERIFY</text>
+<g fill="none" stroke="#78a9bb" stroke-width="1.5" opacity=".55">
+<path d="M785 58H890L927 95H1105M785 252H890L927 215H1105M815 103H875L915 143H1125M815 207H875L915 167H1125"/>
+<circle cx="785" cy="58" r="4"/><circle cx="785" cy="252" r="4"/><circle cx="1105" cy="95" r="4"/><circle cx="1105" cy="215" r="4"/>
+</g>
+<g transform="translate(989 155)">
+<path d="M0 -92L80 -46V46L0 92L-80 46V-46Z" fill="#142738" stroke="#507d8e" stroke-width="1.5"/>
+<path d="M0 -70L60 -35V35L0 70L-60 35V-35Z" fill="none" stroke="url(#accent)" stroke-width="2"/>
+<path d="M-35 -23H-5V-4H-35V23H-5M8 -23H36M8 0H30M8 23H36" fill="none" stroke="#e4f3f6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="-70" r="4" fill="#42d8bd"/><circle cx="0" cy="70" r="4" fill="#6c9fe9"/>
+</g>
+</svg>
