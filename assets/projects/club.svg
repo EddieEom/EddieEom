@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="216" viewBox="0 0 1080 216">
+  <title>HelloWorld · Python  /  FastAPI  /  WebSocket</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0a1024"/><stop offset=".45" stop-color="#131b37"/><stop offset="1" stop-color="#094d57"/></linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.3" fill="#60efcf" opacity=".35"/></pattern>
+  </defs>
+  <rect width="1080" height="216" rx="19" fill="url(#bg)"/>
+  <rect x="675" width="405" height="216" rx="19" fill="url(#grid)"/>
+  <path d="M48 43h54" stroke="#60efcf" stroke-width="6"/>
+  <text x="45" y="117" font-family="Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2" fill="#f7f8ff">HelloWorld</text>
+  <text x="48" y="172" font-family="monospace" font-size="25" fill="#60efcf">Python  /  FastAPI  /  WebSocket</text>
+  <g transform="translate(882 108)" fill="none" stroke="#60efcf">
+    <circle r="97" opacity=".28" stroke-dasharray="3 7" stroke-width="3"/>
+    <g stroke-width="5"><rect x="-56" y="-45" width="112" height="96" rx="14"/><path d="M-56-16H56M-30-57V-33M30-57V-33M-21 15L-7 29L23 1"/></g>
+  </g>
+</svg>

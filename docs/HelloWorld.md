@@ -1,0 +1,43 @@
+<img src="../assets/projects/club.svg" width="100%" alt="HelloWorld">
+
+[팀 저장소와 설치 방법 ↗](https://github.com/HelloWorld-ClubApp/HelloWorld_BackEnd) · [프로필로 돌아가기](../README.md)
+
+# HelloWorld · 동아리 공지와 내 일정을 한 달력에
+
+동아리 발표 날짜는 공지에 있고, 발표 준비 시간은 개인 일정에 있습니다. HelloWorld는 두 일정을 같은 달력에서 보여 줍니다. 회원 가입과 승인, 게시판, 파일 공유, 실시간 채팅도 같은 계정으로 이용합니다.
+
+## 일정 API 실행 화면
+
+![월별·일별 조회와 개인 일정 등록·수정·삭제 경로](../assets/screenshots/club-schedules.png)
+
+**등록한 일정을 다시 불러오기**　테스트 계정으로 ‘동아리 발표 준비’를 등록한 뒤, 같은 날짜를 조회했습니다. 응답의 `PERSONAL`은 개인 일정을 뜻합니다.
+
+![일별 일정 조회 결과와 HTTP 200 응답](../assets/screenshots/club-daily.png)
+
+로컬 FastAPI와 임시 PostgreSQL에서 회원가입(201), 로그인(200), 일정 등록(201), 일별 조회(200)를 확인했습니다. 가입 승인 상태는 테스트 DB에 직접 설정했습니다. 운영자 승인 화면과 실시간 채팅은 이 테스트에 포함하지 않았습니다.
+
+## 직접 따라 하기
+
+1. 서버 실행 후 [Swagger UI](http://127.0.0.1:8000/docs)에서 `POST /api/v1/auth/signup`으로 계정을 만듭니다. 가입 승인 전에는 로그인 요청이 거절됩니다.
+2. 승인된 계정으로 `POST /api/v1/auth/login`을 호출하고 발급된 토큰을 인증 헤더에 사용합니다.
+3. `POST /api/v1/schedules`에 아래 예시를 전송합니다.
+
+```json
+{
+  "title": "동아리 발표 준비",
+  "content": "프로젝트 시연 순서 점검",
+  "start_date": "2026-12-16T16:00:00",
+  "end_date": "2026-12-16T17:00:00"
+}
+```
+
+4. `GET /api/v1/schedules/daily?target_date=2026-12-16`에서 제목과 시간을 확인합니다. 월 단위로 보려면 `GET /api/v1/schedules?year=2026&month=12`를 사용합니다.
+
+## 구현을 읽는 순서
+
+| 기능 | 코드에서 확인할 부분 |
+| --- | --- |
+| 가입과 승인 | [인증 서비스](https://github.com/HelloWorld-ClubApp/HelloWorld_BackEnd/blob/main/app/services/auth_service.py)에서 계정 정보와 가입 상태를 확인합니다. |
+| 캘린더 | [일정 API](https://github.com/HelloWorld-ClubApp/HelloWorld_BackEnd/blob/main/app/api/v1/schedules.py)가 로그인한 사용자의 ID를 [조회 로직](https://github.com/HelloWorld-ClubApp/HelloWorld_BackEnd/blob/main/app/crud/crud_schedule.py)에 넘깁니다. |
+| 게시판과 채팅 | [게시글](https://github.com/HelloWorld-ClubApp/HelloWorld_BackEnd/blob/main/app/api/v1/posts.py)과 [채팅](https://github.com/HelloWorld-ClubApp/HelloWorld_BackEnd/blob/main/app/api/v1/chats.py)의 요청 경로를 분리하고 [서버 진입점](https://github.com/HelloWorld-ClubApp/HelloWorld_BackEnd/blob/main/app/main.py)에서 연결합니다. |
+

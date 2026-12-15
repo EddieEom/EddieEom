@@ -30,6 +30,7 @@
 | 설비 제어·모니터링 | [Digital Twin MES](https://github.com/EddieEom/MES-System) · [Temperature Monitor](https://github.com/EddieEom/Temperature_ModBus) |
 | 공공데이터 | [Busan Parking](https://github.com/EddieEom/Busan_Parking_Website) · [CRIMAP Insight](https://github.com/EddieEom/CRIMAP_INSIGHT) |
 | 업무·데스크톱 | [Campus Manager](https://github.com/EddieEom/Java_Student-Management-System) · [Video Rental](https://github.com/EddieEom/VideoRentalSystem) · [MDI Notepad](https://github.com/EddieEom/csharp-winforms-mdi-notepad) |
+| Python 팀 프로젝트 | [HelloWorld](docs/HelloWorld.md) · [VIPA API](https://github.com/VipaForENG/Vipa_backend) · [VIPA 앱](https://github.com/VipaForENG/Vipa_frontend) |
 | AI 앱과 서버 | [MindBuilder](https://github.com/EddieEom/MindBuilder) · [Sadie Mobile](https://github.com/EddieEom/Sadie_frontend) · [Sadie API](https://github.com/EddieEom/Sadie-backend) |
 | 로컬 에이전트 실험 · 포크 | [Paperclip](https://github.com/EddieEom/paperclip) · [Paperclip Office](https://github.com/EddieEom/paperclip-office) |
 | 사고 기록 | [AI Study Notes](https://github.com/EddieEom/AI-Study-Notes) |
@@ -66,6 +67,15 @@ SIG-5560 계측기 한 대에서 고온 알람 세 건의 발생 시각과 온�
 [저장소](https://github.com/EddieEom/Temperature_ModBus) · [실장비 기록](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/verification.md) · [문제 해결 과정](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/troubleshooting.md)
 
 </details>
+
+## Python · Team Projects
+
+<a href="docs/HelloWorld.md"><img src="assets/projects/club.svg" width="49%" alt="HelloWorld 동아리 플랫폼"></a>
+<a href="docs/VIPA_README.md"><img src="assets/projects/vipa.svg" width="49%" alt="VIPA 영어 학습 API"></a>
+
+**[HelloWorld](docs/HelloWorld.md)**　동아리 공지와 개인 일정을 한 달력에 모았습니다. FastAPI 서버 구조와 DB 설계를 맡았습니다. [일정 등록과 조회 화면](docs/HelloWorld.md#일정-api-실행-화면)에서 데이터가 어떻게 돌아오는지 볼 수 있습니다.
+
+**[VIPA](docs/VIPA_README.md)**　레벨 테스트에서 받은 등급이 다음 회화에 어떻게 쓰일까요? [Python 서버](https://github.com/VipaForENG/Vipa_backend)와 DB를 설계하고 팀원이 만든 [Flutter 화면](https://github.com/VipaForENG/Vipa_frontend)에 평가 결과와 맞춤 시나리오를 연결했습니다.
 
 ## AI Lab
 
