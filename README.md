@@ -1,7 +1,7 @@
 <img src="assets/busan-night.svg" width="100%" alt="Eddie Eom · 부산 야경과 설비 모니터, 흰 강아지 — Systems, Automation, AI">
 
 <p align="center"><strong>엄유준 · Yoojun Eom</strong></p>
-<p align="center"><a href="PORTFOLIO.md">Portfolio ↗</a>　 ·　 <a href="#projects">Projects</a>　 ·　 <a href="#ai-lab">AI Lab</a>　 ·　 <a href="#field-notes">Field Notes</a></p>
+<p align="center"><a href="PORTFOLIO.md">Portfolio ↗</a>　 ·　 <a href="#projects">Projects</a>　 ·　 <a href="#screens">Screens</a>　 ·　 <a href="#ai-lab">AI Lab</a>　 ·　 <a href="#field-notes">Field Notes</a></p>
 
 ### 제품 하나가 화면의 숫자 1이 되기까지, 어떤 기록이 남을까?
 
@@ -68,6 +68,25 @@ SIG-5560 계측기 한 대에서 고온 알람 세 건의 발생 시각과 온�
 
 </details>
 
+## Screens
+
+사진을 누르면 원본 크기로 볼 수 있습니다.
+
+<p align="center">
+<a href="assets/screenshots/parking-results.jpg"><img src="assets/screenshots/parking-results.jpg" width="45%" alt="부산 공영주차장 검색 결과와 요금 안내"></a>
+<a href="https://raw.githubusercontent.com/EddieEom/CRIMAP_INSIGHT/main/docs/screenshots/02-map-and-categories.png"><img src="https://raw.githubusercontent.com/EddieEom/CRIMAP_INSIGHT/main/docs/screenshots/02-map-and-categories.png" width="53%" alt="CRIMAP 지역별 범죄 발생 지도와 유형별 통계"></a>
+</p>
+
+**[Busan Parking](https://github.com/EddieEom/Busan_Parking_Website)** · 공영주차장 검색 결과　 /　 **[CRIMAP Insight](https://github.com/EddieEom/CRIMAP_INSIGHT)** · 지역별 범죄 발생 건수
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/EddieEom/Java_Student-Management-System/main/docs/screenshots/erp-courses.webp"><img src="https://raw.githubusercontent.com/EddieEom/Java_Student-Management-System/main/docs/screenshots/erp-courses.webp" width="32%" alt="학사정보시스템 과목 목록과 검색 조건"></a>
+<a href="assets/screenshots/video-rental.jpg"><img src="assets/screenshots/video-rental.jpg" width="32%" alt="비디오 대여 프로그램의 관리 화면"></a>
+<a href="assets/screenshots/mdi-notepad.jpg"><img src="assets/screenshots/mdi-notepad.jpg" width="32%" alt="메모장 안에서 여러 문서를 동시에 연 화면"></a>
+</p>
+
+**[Campus Manager](https://github.com/EddieEom/Java_Student-Management-System)** · 과목 조회　 /　 **[Video Rental](https://github.com/EddieEom/VideoRentalSystem)** · 대여·반납　 /　 **[MDI Notepad](https://github.com/EddieEom/csharp-winforms-mdi-notepad)** · 여러 문서 편집
+
 ## Python · Team Projects
 
 <a href="docs/HelloWorld.md"><img src="assets/projects/club.svg" width="49%" alt="HelloWorld 동아리 플랫폼"></a>
@@ -75,7 +94,22 @@ SIG-5560 계측기 한 대에서 고온 알람 세 건의 발생 시각과 온�
 
 **[HelloWorld](docs/HelloWorld.md)**　동아리 공지와 개인 일정을 한 달력에 모았습니다. FastAPI 서버 구조와 DB 설계를 맡았습니다. [일정 등록과 조회 화면](docs/HelloWorld.md#일정-api-실행-화면)에서 데이터가 어떻게 돌아오는지 볼 수 있습니다.
 
+<p align="center">
+<a href="assets/screenshots/club-schedules.png"><img src="assets/screenshots/club-schedules.png" width="49%" alt="HelloWorld 일정 등록·조회·수정·삭제 API"></a>
+<a href="assets/screenshots/club-daily.png"><img src="assets/screenshots/club-daily.png" width="49%" alt="동아리 발표 준비 일정을 등록하고 일별 조회한 실제 응답"></a>
+</p>
+
+*테스트 계정으로 ‘동아리 발표 준비’를 등록하고 같은 날짜로 조회한 결과입니다.*
+
 **[VIPA](docs/VIPA_README.md)**　레벨 테스트에서 받은 등급이 다음 회화에 어떻게 쓰일까요? [Python 서버](https://github.com/VipaForENG/Vipa_backend)와 DB를 설계하고 팀원이 만든 [Flutter 화면](https://github.com/VipaForENG/Vipa_frontend)에 평가 결과와 맞춤 시나리오를 연결했습니다.
+
+<p align="center">
+<a href="assets/screenshots/vipa-test.jpg"><img src="assets/screenshots/vipa-test.jpg" width="21%" alt="VIPA 팀 앱의 영어 레벨 테스트"></a>
+<a href="assets/screenshots/vipa-conversation.jpg"><img src="assets/screenshots/vipa-conversation.jpg" width="21%" alt="VIPA 팀 앱의 음성 회화 연습"></a>
+<a href="assets/screenshots/vipa-categories.png"><img src="assets/screenshots/vipa-categories.png" width="55%" alt="VIPA 백엔드에서 조회한 회화 상황 카테고리 8개"></a>
+</p>
+
+*왼쪽 두 장은 팀 앱의 레벨 테스트와 회화 화면입니다. 오른쪽은 로컬 SQLite에서 공항·은행 등 8개 상황을 조회한 API 응답입니다.*
 
 ## AI Lab
 
@@ -87,8 +121,39 @@ SIG-5560 계측기 한 대에서 고온 알람 세 건의 발생 시각과 온�
 **[MindBuilder](https://github.com/EddieEom/MindBuilder) · 프로토타입**  
 AI가 내게 다음 행동을 추천한다면 어떤 기록을 먼저 읽어야 할까요? 이 질문에서 시작해 사용자 답변을 저장하고, 정해 둔 규칙으로 정리한 뒤 필요한 정보를 언어 모델에 전달하는 앱을 만들었습니다. 일부 화면은 테스트 데이터를 사용합니다.
 
+<p align="center">
+<a href="https://raw.githubusercontent.com/EddieEom/MindBuilder/main/frontend/artifacts/previews/hos.png"><img src="https://raw.githubusercontent.com/EddieEom/MindBuilder/main/frontend/artifacts/previews/hos.png" width="25%" alt="MindBuilder 대시보드 미리보기"></a>
+<a href="https://raw.githubusercontent.com/EddieEom/MindBuilder/main/frontend/artifacts/previews/growth.png"><img src="https://raw.githubusercontent.com/EddieEom/MindBuilder/main/frontend/artifacts/previews/growth.png" width="25%" alt="성장 기록 미리보기"></a>
+<a href="https://raw.githubusercontent.com/EddieEom/MindBuilder/main/frontend/artifacts/previews/archive.png"><img src="https://raw.githubusercontent.com/EddieEom/MindBuilder/main/frontend/artifacts/previews/archive.png" width="25%" alt="기록 보관함 미리보기"></a>
+</p>
+
+**[Sadie Mobile](https://github.com/EddieEom/Sadie_frontend) · [FastAPI](https://github.com/EddieEom/Sadie-backend)**  
+채팅방을 다시 열면 지난 대화를 시간순으로 불러옵니다. Flutter 위젯 테스트에서 로그인 화면과 예시 대화를 촬영했습니다.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/EddieEom/Sadie_frontend/main/docs/images/login.png"><img src="https://raw.githubusercontent.com/EddieEom/Sadie_frontend/main/docs/images/login.png" width="23%" alt="Sadie 로그인 화면"></a>
+<a href="https://raw.githubusercontent.com/EddieEom/Sadie_frontend/main/docs/images/chat.png"><img src="https://raw.githubusercontent.com/EddieEom/Sadie_frontend/main/docs/images/chat.png" width="23%" alt="예시 대화 네 건을 불러온 Sadie 채팅방"></a>
+<a href="https://raw.githubusercontent.com/EddieEom/Sadie-backend/main/docs/images/chat-api.png"><img src="https://raw.githubusercontent.com/EddieEom/Sadie-backend/main/docs/images/chat-api.png" width="50%" alt="Sadie 대화 및 채팅방 관리 API 목록"></a>
+</p>
+
+<details>
+<summary>Sadie 서버의 실제 응답 보기</summary>
+
+<a href="https://raw.githubusercontent.com/EddieEom/Sadie-backend/main/docs/images/server-response.png"><img src="https://raw.githubusercontent.com/EddieEom/Sadie-backend/main/docs/images/server-response.png" width="100%" alt="로컬 서버의 GET / 요청에 대한 HTTP 200 응답"></a>
+
+로컬 서버의 기동과 루트 경로 응답을 확인했습니다. 이 테스트에는 계정 인증과 외부 모델 호출이 포함되지 않았습니다.
+
+</details>
+
 **[Local Agents](https://github.com/EddieEom/paperclip) · 실험 중**  
 AI가 제안한 일을 실제로 실행하려면 어디서 내 승인을 받아야 할까요? Paperclip과 [Paperclip Office](https://github.com/EddieEom/paperclip-office)를 로컬에서 연결해 업무를 배정하고 실행 권한을 나누는 방식을 실험합니다.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/EddieEom/paperclip/master/doc/assets/pap-3368/desktop-planning-detail.png"><img src="https://raw.githubusercontent.com/EddieEom/paperclip/master/doc/assets/pap-3368/desktop-planning-detail.png" width="49%" alt="Paperclip 원본의 작업 계획 상세 화면"></a>
+<a href="https://raw.githubusercontent.com/EddieEom/paperclip-office/main/docs/screenshots/office.png"><img src="https://raw.githubusercontent.com/EddieEom/paperclip-office/main/docs/screenshots/office.png" width="49%" alt="Paperclip Office 원본의 픽셀 사무실 데모"></a>
+</p>
+
+*두 이미지는 포크한 [Paperclip](https://github.com/paperclipai/paperclip)과 [Paperclip Office](https://github.com/Kshitijm7/paperclip-office) 원본 프로젝트의 공개 데모입니다.*
 
 ## Field Notes
 
@@ -97,6 +162,13 @@ AI가 제안한 일을 실제로 실행하려면 어디서 내 승인을 받아�
 > [AI가 이해하는 것처럼 답한다면, 실제로 이해했다고 볼 수 있을까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/consciousness-self-and-responsibility.md)
 >
 > [AI가 더 나은 AI를 만들게 되면, 누가 기술의 방향을 결정할까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/recursive-self-improvement-and-civilization.md)
+
+<details>
+<summary>AI Study Notes · 연구 시차와 활용 시차를 구분한 본문 미리보기</summary>
+
+<a href="https://raw.githubusercontent.com/EddieEom/AI-Study-Notes/main/docs/images/note.png"><img src="https://raw.githubusercontent.com/EddieEom/AI-Study-Notes/main/docs/images/note.png" width="100%" alt="재귀적 자기 개선 노트 첫 절의 본문과 시차 비교표"></a>
+
+</details>
 
 ---
 
