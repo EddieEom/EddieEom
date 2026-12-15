@@ -21,10 +21,10 @@ LG이노텍과 CJ제일제당에서 생산 설비를 운전했습니다. 대학�
 ㈜퍼씨엠에 공정과 연동 조건을 전달해 MELSOFT Gemini 가상 설비 모델을 제공받았습니다. 작업지시와 생산 현황을 보여 주는 WinForms 화면, 서버와 DB를 구성하고 PLC 시뮬레이터를 연결했습니다.
 
 - **제어**　작업자가 HMI에서 시작·정지를 누르면 ASP.NET Core 서버가 SignalR로 게이트웨이에 명령을 보냅니다. 게이트웨이는 MX Component를 통해 PLC 시뮬레이터에 전달합니다.
-- **수집**　제품 이동과 검사 결과를 MQTT로 받아 SQL Server에 저장합니다. 생산 수량이 맞는지 확인할 때는 LOT별 이력과 서버 로그를 화면 수량에 대조했습니다.
+- **수집**　제품 이동과 검사 결과를 MQTT로 받아 SQL Server에 저장합니다. HMI에 표시된 생산 수량과 DB에 기록된 생산 수량을 대조했습니다.
 
 **같은 지점에서 멈추던 프레스**  
-PLC 갱신 주기를 조정해도 정지 구간이 같았습니다. MQTT 발행 구간을 측정해 메시지를 보낼 때마다 외부 프로그램의 종료를 기다리는 동작을 확인했습니다. 발행 프로세스를 재사용하도록 바꾸고 같은 조건에서 다시 실행하자 해당 구간을 통과했습니다.
+PLC 갱신 주기를 바꿔도 같은 구간에서 멈췄습니다. 가상 설비의 Python 스크립트에 측정 코드를 넣어 MQTT로 생산 데이터를 한 건씩 보내는 데 걸리는 시간을 쟀습니다. 매번 외부 프로그램의 종료를 기다리는 동작을 확인하고, AI가 제안한 대로 발행 프로세스를 재사용하도록 바꿨습니다. 같은 조건에서 다시 실행하자 프레스가 해당 구간을 통과했습니다.
 
 **별도 통신 시험**　Linux에서 1분간 메시지 60,000건을 보내고 TCP 연결이 끊긴 동안 100건을 더 발행했습니다. 복구 후 게이트웨이 수신 기록에서 **고유 ID 60,100건, 누락 0건, 중복 0건**을 확인했습니다. 측정 범위는 시험용 브로커부터 게이트웨이 수신부까지입니다. 실제 PLC와 Windows 화면을 포함한 장시간 부하 시험은 남아 있습니다.
 
@@ -53,7 +53,9 @@ PLC 갱신 주기를 조정해도 정지 구간이 같았습니다. MQTT 발행 
 | 작업자 확인 | 16:08:00 |
 | 정상 복귀 | 16:08:19 · 확인 후 19초 |
 
-고온 알람 3건의 발생 시각과 온도를 화면, SQL 이력, 카카오톡 수신 내역에서 대조했습니다. 발송 직후 대기 상태였던 건도 최종 이력과 실제 메시지까지 확인했습니다.
+- **고온 시험**　실제 센서에 열을 가해 온도 변화와 알람 발생을 확인했습니다. 알람 세 건의 시각과 온도를 화면, SQL 이력, 카카오톡 메시지에서 대조했습니다.
+- **통신 시험**　TCP 연결 상태를 기준으로 통신 단절을 따로 시험했습니다. [Modbus/TCP 수신 코드](https://github.com/EddieEom/Temperature_ModBus/blob/main/Temperature_Modbus/MainForm.cs#L93-L160)는 응답의 트랜잭션 ID가 요청 ID와 일치하는지 검사합니다.
+- **오류 이력**　[SQL 저장 프로시저](https://github.com/EddieEom/Temperature_ModBus/blob/main/SQL/%EC%98%A4%EB%A5%98%20%EC%95%8C%EB%9E%8C%20%EC%A0%80%EC%9E%A5%20%ED%94%84%EB%A1%9C%EC%8B%9C%EC%A0%80.sql#L30-L72)는 같은 장비에 같은 오류가 이미 기록돼 있는지 조회한 뒤 새 오류를 등록하거나 기존 오류의 복귀 시각을 갱신합니다. 조회부터 등록 또는 갱신까지 하나의 DB 트랜잭션으로 묶습니다.
 
 [실장비 시험 기록](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/verification.md) · [문제 해결 과정](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/troubleshooting.md)
 
@@ -87,9 +89,11 @@ PLC 갱신 주기를 조정해도 정지 구간이 같았습니다. MQTT 발행 
 
 ### 04　[VIPA](https://github.com/VipaForENG/Vipa_backend) · 영어 레벨 평가와 맞춤 회화
 
-**DB·백엔드 개발 및 Flutter 초기 구조 구성**　 /　 FastAPI · PostgreSQL · SQLAlchemy · Render · Supabase
+**공동 기획 · 백엔드 전반 담당**　 /　 FastAPI · PostgreSQL · SQLAlchemy · Render · Supabase
 
-팀원이 구현한 Flutter 앱에서 시험을 다시 봐도 이전 평가를 확인할 수 있도록, 현재 등급은 갱신하고 회차별 분석은 새 기록으로 저장했습니다. 회화 요청에는 현재 등급을 전달해 학습 수준에 맞는 시나리오를 생성했습니다.
+팀원들과 학습 흐름을 기획하고 DB 테이블과 테이블 간 관계를 설계했습니다. 기능을 수정할 때 관련 코드를 쉽게 찾을 수 있도록 백엔드 디렉터리를 기능별로 나눴습니다.
+
+팀원이 구현한 Flutter 앱에서 시험을 다시 봐도 이전 평가를 확인할 수 있도록 현재 등급은 갱신하고 회차별 분석은 새 기록으로 저장했습니다. 회화 요청에는 현재 등급을 전달해 학습 수준에 맞는 시나리오를 생성했습니다.
 
 **검증**　앱에서 레벨 테스트를 풀고 평가 결과를 확인한 뒤 맞춤 시나리오로 대화하는 과정까지 연결했습니다. 어휘 자료는 AI Hub의 영어 문장을 기존 Hugging Face 모델로 CEFR A1~C2 수준에 따라 분류해 준비했습니다.
 
@@ -109,7 +113,7 @@ PLC 갱신 주기를 조정해도 정지 구간이 같았습니다. MQTT 발행 
 
 ### AI Company Lab · 구축 중
 
-**AI 직원에게 업무를 맡길 때 사람의 승인이 필요한 지점을 시험하고 있습니다.** [Paperclip](https://github.com/EddieEom/paperclip)과 [Paperclip Office](https://github.com/EddieEom/paperclip-office)를 포크해 로컬에서 연결했습니다.
+**회사 업무를 어디까지 AI에 맡길 수 있을까?** 오픈소스 [Paperclip](https://github.com/EddieEom/paperclip)과 [Paperclip Office](https://github.com/EddieEom/paperclip-office)를 포크해 로컬에서 연결하고, AI 직원이 스스로 처리할 수 있는 일과 사람의 승인이 필요한 일을 구분하는 실험을 진행하고 있습니다.
 
 - **확인한 동작**　테스트용 AI 직원에게 업무를 배정하고 가상 사무실에서 담당 업무를 확인했습니다.
 - **진행 중**　승인이 필요한 업무가 실제로 승인 전까지 실행되지 않는지 확인하고 있습니다.
@@ -183,7 +187,7 @@ PLC 갱신 주기를 조정해도 정지 구간이 같았습니다. MQTT 발행 
 <details>
 <summary><strong>비디오 대여 관리</strong>　C# · WinForms · SQL Server</summary>
 
-수업의 CRUD 과제를 고객·비디오 등록부터 대여·반납 이력 조회까지 확장했습니다. JOIN과 집계 쿼리를 저장 프로시저로 분리하고 ADO.NET 비동기 호출이 끝난 뒤 화면을 갱신했습니다. 조회 결과는 ClosedXML로 엑셀에 내보냅니다.
+수업의 CRUD 과제를 고객·비디오 등록부터 대여·반납 이력 조회까지 확장했습니다. 여러 화면에서 같은 SQL을 다시 작성하지 않도록 자주 쓰는 JOIN과 집계 쿼리를 저장 프로시저로 묶었습니다. ADO.NET 비동기 호출이 끝나면 화면을 갱신하고, 조회 결과는 ClosedXML로 엑셀에 내보냅니다.
 
 <a href="https://github.com/EddieEom/VideoRentalSystem"><img src="assets/screenshots/video-rental.jpg" width="100%" alt="비디오 대여 관리 프로그램"/></a>
 
@@ -233,7 +237,7 @@ PLC 갱신 주기를 조정해도 정지 구간이 같았습니다. MQTT 발행 
 | 산업 통신 | Modbus/TCP로 온도 수집 · MQTT로 생산 이벤트 수신 · SignalR과 MX Component로 제어 명령 전달 |
 | Windows 앱 | C# WinForms로 HMI 구현 · ScottPlot으로 온도 시각화 · ClosedXML로 조회 결과 출력 |
 | 서버 | ASP.NET Core로 설비·통계 API 구현 · Spring Boot와 Spring Security로 학사 관리 웹과 API 인증 구성 · Python FastAPI로 동아리·학습 서비스 연결 |
-| 데이터 | SQL Server에서 저장 프로시저와 트랜잭션 사용 · PostgreSQL에서 학습 이력 설계 · ADO.NET, EF Core, JPA, SQLAlchemy로 데이터 접근 |
+| 데이터 | SQL Server 저장 프로시저로 반복 쿼리 재사용 · 오류 이력 조회와 갱신에 DB 트랜잭션 적용 · PostgreSQL 학습 이력 설계 · ADO.NET, EF Core, JPA, SQLAlchemy로 데이터 접근 |
 | 웹·모바일 | Vue와 TypeScript로 통계 표시 · Thymeleaf와 JavaScript로 관리 화면 구성 · Flutter 앱 실습과 서버 연동 |
 | 개발·운영 환경 | Git과 GitHub로 변경 관리 · Docker로 SQL Server 실행 · Linux/WSL과 SSH로 서버 접속 · Swagger로 API 확인 · Render와 Cloudflare Pages 배포 |
 | AI 활용 | LLM API와 MCP 연동 · Hugging Face 모델로 문장 분류 · LLaMA 추가 학습 실험 · AI 에이전트 업무 배정 실험 |

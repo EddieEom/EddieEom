@@ -3,7 +3,7 @@
 <p align="center"><strong>엄유준 · Yoojun Eom</strong></p>
 <p align="center"><a href="#projects">대표 작업</a>　·　<a href="#ai-company-lab">AI 회사</a>　·　<a href="#field-notes">연구 노트</a>　·　<a href="#archive">작업 모음</a>　·　<a href="PORTFOLIO.md">이력과 포트폴리오 ↗</a></p>
 
-공장에서 설비를 운전할 때는 다음 공정에 넘길 수량과 전산 기록을 맞춰 봤습니다. 대학에서 생산 관리 화면을 만들 때는 반대 방향으로 따라갔습니다. 화면에 찍힌 숫자 하나에서 출발해 서버 로그와 DB 기록을 거쳐 설비 신호까지 확인했습니다.
+공장에서 설비를 운전할 때는 다음 공정에 넘길 수량과 전산 기록을 맞춰 봤습니다. 대학에서 생산 관리 화면을 만들 때도 화면에 표시된 생산 수량과 DB에 저장된 수량을 비교했습니다.
 
 요즘은 **통신 프로그래밍**을 깊이 공부하고 있습니다. 사이드 프로젝트로는 **AI 직원들이 함께 일하는 가상 회사**를 구축하고 있습니다.
 
@@ -16,7 +16,7 @@
 
 ### 01　[Digital Twin MES](https://github.com/EddieEom/MES-System) · 같은 지점에서 멈추던 프레스
 
-가상 프레스에 HMI와 서버, PLC 시뮬레이터를 연결했습니다. PLC 갱신 주기를 바꿔도 같은 구간에서 멈췄습니다. MQTT 발행 시간을 재 보니 메시지 하나를 보낼 때마다 외부 프로그램이 종료될 때까지 기다리고 있었습니다.
+HMI와 서버, PLC 시뮬레이터를 연결한 가상 프레스가 같은 구간에서 자꾸 멈췄습니다. PLC 갱신 주기를 바꿔도 증상이 같아 가상 설비의 **Python 스크립트에 시간을 재는 코드를 추가했습니다.** MQTT로 생산 데이터를 보낼 때마다 외부 프로그램이 종료될 때까지 기다리는 구간이 있었습니다.
 
 AI에 증상과 로그를 전달해 수정안을 받았습니다. **발행 프로세스를 재사용하도록 바꾼 뒤 같은 조건에서 다시 돌렸고, 프레스가 멈추던 구간을 통과했습니다.**
 
@@ -35,7 +35,7 @@ AI에 증상과 로그를 전달해 수정안을 받았습니다. **발행 프�
 
 작업자가 19번 알람을 확인한 시각은 **16:08:00**, 온도가 정상 범위로 돌아온 시각은 **16:08:19**였습니다. 확인 버튼을 누른 순간과 설비가 복귀한 순간을 구분할 수 있도록 두 시각을 따로 저장했습니다.
 
-SIG-5560 계측기에서 발생한 고온 알람 세 건의 시각과 온도를 화면, SQL 이력, 카카오톡 수신 메시지에서 대조했습니다.
+실제 센서에 열을 가해 고온 알람을 시험하고, 알람 세 건의 시각과 온도를 화면, SQL 이력, 카카오톡 메시지에서 대조했습니다. 통신 단절은 TCP 연결 상태를 기준으로 따로 시험했습니다.
 
 [실장비 검증 기록](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/verification.md) · [문제 해결 과정](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/troubleshooting.md)
 
@@ -68,7 +68,7 @@ SIG-5560 계측기에서 발생한 고온 알람 세 건의 시각과 온도를 
 
 ### 04　[VIPA](https://github.com/VipaForENG/Vipa_backend) · 레벨 테스트에서 다음 회화까지
 
-영어 시험을 다시 보면 현재 등급은 달라져도 지난 평가 내용은 남아야 합니다. DB와 Python 서버를 맡아 **현재 등급과 회차별 분석을 분리해 저장**했습니다. 팀원이 만든 Flutter 화면에 결과를 연결하고, 평가받은 수준으로 상황별 대화를 생성해 회화까지 진행했습니다.
+팀원들과 영어 학습 앱을 기획하고 백엔드 개발 전반을 맡았습니다. 시험을 다시 봐도 이전 평가를 볼 수 있도록 **현재 등급과 회차별 분석을 분리해 저장**했습니다. 팀원이 만든 Flutter 앱에서 시험을 마치면 새 등급에 맞춰 회화 연습을 시작할 수 있습니다.
 
 [팀 앱](https://github.com/VipaForENG/Vipa_frontend) · [담당 범위와 학습 흐름](docs/VIPA_README.md)
 
@@ -94,11 +94,11 @@ SIG-5560 계측기에서 발생한 고온 알람 세 건의 시각과 온도를 
 <a href="https://github.com/EddieEom/paperclip"><img src="assets/agents.svg" width="55%" alt="AI 회사 구축 중 · 역할 분담, 업무 배정, 사람의 승인"></a>
 </p>
 
-**구축 중　·　AI 직원들에게 어디까지 맡길 수 있을까?**
+**구축 중　·　회사 업무를 어디까지 AI에 맡길 수 있을까?**
 
-[Paperclip](https://github.com/EddieEom/paperclip)에서 테스트용 AI 직원에게 업무를 배정하고, [Paperclip Office](https://github.com/EddieEom/paperclip-office)의 가상 사무실에서 담당 업무가 표시되는 것까지 확인했습니다.
+오픈소스 [Paperclip](https://github.com/EddieEom/paperclip)과 [Paperclip Office](https://github.com/EddieEom/paperclip-office)를 로컬에서 연결했습니다. 테스트용 AI 직원에게 일을 배정하고 가상 사무실에 담당 업무가 표시되는 것까지 확인했습니다.
 
-지금은 업무를 배정한 뒤 **제 승인이 필요한 작업이 실제로 승인 전까지 멈춰 있는지** 시험하고 있습니다.
+지금은 사람이 승인해야 하는 작업을 AI 직원이 **승인 전까지 보류하는지** 시험하고 있습니다.
 
 <details>
 <summary>가상 사무실과 업무 배정 화면 · 오픈소스 원본 데모</summary>
