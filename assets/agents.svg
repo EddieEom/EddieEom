@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
-<title>AI Company Lab · Roles  /  Tasks  /  Approval</title>
+<title>AI Company Lab · WORK IN PROGRESS  /  구축 중</title>
 <defs>
 <linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#0b1325"/><stop offset="1" stop-color="#532c30"/></linearGradient>
 <pattern id="dot" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#ffc68c" opacity=".25"/></pattern>
@@ -8,5 +8,5 @@
 <rect width="640" height="320" rx="22" fill="url(#dot)"/>
 <path d="M138 104H500" stroke="#ffad72" stroke-width="4" stroke-dasharray="7 8"/><rect x="94" y="54" width="102" height="102" rx="22" fill="#382538" stroke="#ffa768" stroke-width="3"/><rect x="269" y="54" width="102" height="102" rx="22" fill="#382538" stroke="#ffa768" stroke-width="3"/><rect x="444" y="54" width="102" height="102" rx="22" fill="#382538" stroke="#ffa768" stroke-width="3"/><path d="M120 84h50m-50 20h39m-39 20h27M296 104l24-24 24 24-24 24zM470 105l17 17 32-36" stroke="#ffce9b" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="32" y="247" font-family="Arial, sans-serif" font-size="43" font-weight="bold" letter-spacing="-1.5" fill="white">AI Company Lab</text>
-<text x="34" y="287" font-family="monospace" font-size="23" fill="#ffc68c">Roles  /  Tasks  /  Approval</text>
+<text x="34" y="287" font-family="monospace" font-size="23" fill="#ffc68c">WORK IN PROGRESS  /  구축 중</text>
 </svg>

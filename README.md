@@ -9,7 +9,7 @@
 
 <a href="https://github.com/EddieEom/MES-System"><img src="assets/mes-flow.svg" width="100%" alt="가상 프레스 생산 이벤트 수집 경로 · Gemini → MQTT → Gateway → API → SQL Server"></a>
 
-설비와 IT 인프라 운영에 관심이 있습니다. 요즘은 **AI 직원들로 회사를 꾸려 보는 실험**을 하고 있습니다.
+설비와 IT 인프라 운영에 관심이 있습니다. 현재 **AI 직원들이 함께 일하는 가상 회사를 구축 중입니다.**
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
@@ -32,7 +32,7 @@
 | 업무·데스크톱 | [Campus Manager](https://github.com/EddieEom/Java_Student-Management-System) · [Video Rental](https://github.com/EddieEom/VideoRentalSystem) · [MDI Notepad](https://github.com/EddieEom/csharp-winforms-mdi-notepad) |
 | Python 팀 프로젝트 | [HelloWorld](docs/HelloWorld.md) · [VIPA API](https://github.com/VipaForENG/Vipa_backend) · [VIPA 앱](https://github.com/VipaForENG/Vipa_frontend) |
 | AI 앱과 서버 | [MindBuilder](https://github.com/EddieEom/MindBuilder) · [Sadie Mobile](https://github.com/EddieEom/Sadie_frontend) · [Sadie API](https://github.com/EddieEom/Sadie-backend) |
-| AI 회사 실험 · 오픈소스 포크 | [Paperclip](https://github.com/EddieEom/paperclip) · [Paperclip Office](https://github.com/EddieEom/paperclip-office) |
+| AI 회사 구축 중 · 오픈소스 포크 | [Paperclip](https://github.com/EddieEom/paperclip) · [Paperclip Office](https://github.com/EddieEom/paperclip-office) |
 | 사고 기록 | [AI Study Notes](https://github.com/EddieEom/AI-Study-Notes) |
 
 </details>
@@ -115,7 +115,7 @@ SIG-5560 계측기 한 대에서 고온 알람 세 건의 발생 시각과 온�
 
 <p align="center">
 <a href="https://github.com/EddieEom/MindBuilder"><img src="assets/mind.svg" width="49%" alt="MindBuilder · 사용자 기록에서 AI 추천까지"></a>
-<a href="https://github.com/EddieEom/paperclip"><img src="assets/agents.svg" width="49%" alt="AI 회사 실험 · 역할 분담, 업무 배정, 사람의 승인"></a>
+<a href="https://github.com/EddieEom/paperclip"><img src="assets/agents.svg" width="49%" alt="AI 회사 구축 중 · 역할 분담, 업무 배정, 사람의 승인"></a>
 </p>
 
 **[MindBuilder](https://github.com/EddieEom/MindBuilder) · 프로토타입**  
@@ -145,20 +145,20 @@ AI가 내게 다음 행동을 추천한다면 어떤 기록을 먼저 읽어야 
 
 </details>
 
-### AI Company Lab · AI 직원들로 회사 꾸리기
+### AI Company Lab · 구축 중
 
 **내가 목표를 정하면, AI 직원들이 역할을 나눠 어디까지 일을 진행할 수 있을까?**
 
-이 질문을 시험하려고 내 컴퓨터에 가상 사무실을 만들었습니다. [Paperclip](https://github.com/EddieEom/paperclip)에서 AI 직원별로 역할과 업무를 배정하고, [Paperclip Office](https://github.com/EddieEom/paperclip-office)에서 누가 어떤 일을 맡고 있는지 확인합니다.
+이 질문을 시험하기 위해 제 컴퓨터에 가상 사무실을 만들고 있습니다. [Paperclip](https://github.com/EddieEom/paperclip)에서 테스트용 AI 직원들에게 업무를 배정하고, [Paperclip Office](https://github.com/EddieEom/paperclip-office)에서 담당 업무가 어떻게 표시되는지 확인했습니다.
 
-지금은 직원들이 스스로 진행할 일과 내 승인을 기다려야 할 일을 나눠 보고 있습니다.
+지금은 AI 직원이 직접 처리할 일과 제 승인이 필요한 일을 구분하고, 그 기준대로 실행되는지 테스트하고 있습니다.
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/EddieEom/paperclip/master/doc/assets/pap-3368/desktop-planning-detail.png"><img src="https://raw.githubusercontent.com/EddieEom/paperclip/master/doc/assets/pap-3368/desktop-planning-detail.png" width="49%" alt="Paperclip 원본의 작업 계획 상세 화면"></a>
 <a href="https://raw.githubusercontent.com/EddieEom/paperclip-office/main/docs/screenshots/office.png"><img src="https://raw.githubusercontent.com/EddieEom/paperclip-office/main/docs/screenshots/office.png" width="49%" alt="Paperclip Office 원본의 픽셀 사무실 데모"></a>
 </p>
 
-*두 이미지는 포크한 [Paperclip](https://github.com/paperclipai/paperclip)과 [Paperclip Office](https://github.com/Kshitijm7/paperclip-office) 원본 프로젝트의 공개 데모입니다.*
+*위 두 이미지는 포크한 [Paperclip](https://github.com/paperclipai/paperclip)과 [Paperclip Office](https://github.com/Kshitijm7/paperclip-office) 원본 프로젝트의 공개 데모입니다.*
 
 ## Field Notes
 
