@@ -9,7 +9,7 @@
 
 <a href="https://github.com/EddieEom/MES-System"><img src="assets/mes-flow.svg" width="100%" alt="가상 프레스 생산 이벤트 수집 경로 · Gemini → MQTT → Gateway → API → SQL Server"></a>
 
-요즘은 설비와 IT 인프라 운영에 관심이 있습니다. 개인 작업에서는 AI에 일을 맡길 때 **어떤 정보를 주고, 어느 단계에서 직접 확인할지** 실험합니다.
+설비와 IT 인프라 운영에 관심이 있습니다. 요즘은 **AI 직원들로 회사를 꾸려 보는 실험**을 하고 있습니다.
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
@@ -32,7 +32,7 @@
 | 업무·데스크톱 | [Campus Manager](https://github.com/EddieEom/Java_Student-Management-System) · [Video Rental](https://github.com/EddieEom/VideoRentalSystem) · [MDI Notepad](https://github.com/EddieEom/csharp-winforms-mdi-notepad) |
 | Python 팀 프로젝트 | [HelloWorld](docs/HelloWorld.md) · [VIPA API](https://github.com/VipaForENG/Vipa_backend) · [VIPA 앱](https://github.com/VipaForENG/Vipa_frontend) |
 | AI 앱과 서버 | [MindBuilder](https://github.com/EddieEom/MindBuilder) · [Sadie Mobile](https://github.com/EddieEom/Sadie_frontend) · [Sadie API](https://github.com/EddieEom/Sadie-backend) |
-| 로컬 에이전트 실험 · 포크 | [Paperclip](https://github.com/EddieEom/paperclip) · [Paperclip Office](https://github.com/EddieEom/paperclip-office) |
+| AI 회사 실험 · 오픈소스 포크 | [Paperclip](https://github.com/EddieEom/paperclip) · [Paperclip Office](https://github.com/EddieEom/paperclip-office) |
 | 사고 기록 | [AI Study Notes](https://github.com/EddieEom/AI-Study-Notes) |
 
 </details>
@@ -115,7 +115,7 @@ SIG-5560 계측기 한 대에서 고온 알람 세 건의 발생 시각과 온�
 
 <p align="center">
 <a href="https://github.com/EddieEom/MindBuilder"><img src="assets/mind.svg" width="49%" alt="MindBuilder · 사용자 기록에서 AI 추천까지"></a>
-<a href="https://github.com/EddieEom/paperclip"><img src="assets/agents.svg" width="49%" alt="로컬 에이전트 실험 · 업무 배정, 검토, 승인"></a>
+<a href="https://github.com/EddieEom/paperclip"><img src="assets/agents.svg" width="49%" alt="AI 회사 실험 · 역할 분담, 업무 배정, 사람의 승인"></a>
 </p>
 
 **[MindBuilder](https://github.com/EddieEom/MindBuilder) · 프로토타입**  
@@ -145,8 +145,13 @@ AI가 내게 다음 행동을 추천한다면 어떤 기록을 먼저 읽어야 
 
 </details>
 
-**[Local Agents](https://github.com/EddieEom/paperclip) · 실험 중**  
-AI가 제안한 일을 실제로 실행하려면 어디서 내 승인을 받아야 할까요? Paperclip과 [Paperclip Office](https://github.com/EddieEom/paperclip-office)를 로컬에서 연결해 업무를 배정하고 실행 권한을 나누는 방식을 실험합니다.
+### AI Company Lab · AI 직원들로 회사 꾸리기
+
+**내가 목표를 정하면, AI 직원들이 역할을 나눠 어디까지 일을 진행할 수 있을까?**
+
+이 질문을 시험하려고 내 컴퓨터에 가상 사무실을 만들었습니다. [Paperclip](https://github.com/EddieEom/paperclip)에서 AI 직원별로 역할과 업무를 배정하고, [Paperclip Office](https://github.com/EddieEom/paperclip-office)에서 누가 어떤 일을 맡고 있는지 확인합니다.
+
+지금은 직원들이 스스로 진행할 일과 내 승인을 기다려야 할 일을 나눠 보고 있습니다.
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/EddieEom/paperclip/master/doc/assets/pap-3368/desktop-planning-detail.png"><img src="https://raw.githubusercontent.com/EddieEom/paperclip/master/doc/assets/pap-3368/desktop-planning-detail.png" width="49%" alt="Paperclip 원본의 작업 계획 상세 화면"></a>
