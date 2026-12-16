@@ -2,7 +2,7 @@
 
 # 엄유준 · 기술 포트폴리오
 
-**Yoojun Eom　 /　 Industrial Systems · Software · AI**
+**Yujun Eom　 /　 Industrial Systems · Software · AI**
 
 LG이노텍과 CJ제일제당에서 생산 설비를 운전했습니다. 대학에서는 작업자가 화면에서 내린 명령이 설비에 전달되고, 설비에서 발생한 데이터가 다시 화면에 표시되는 과정을 구현했습니다.
 
@@ -26,7 +26,7 @@ LG이노텍과 CJ제일제당에서 생산 설비를 운전했습니다. 대학�
 **같은 지점에서 멈추던 프레스**  
 PLC 갱신 주기를 바꿔도 같은 구간에서 멈췄습니다. 가상 설비의 Python 스크립트에 측정 코드를 넣어 MQTT로 생산 데이터를 한 건씩 보내는 데 걸리는 시간을 쟀습니다. 매번 외부 프로그램의 종료를 기다리는 동작을 확인하고, AI가 제안한 대로 발행 프로세스를 재사용하도록 바꿨습니다. 같은 조건에서 다시 실행하자 프레스가 해당 구간을 통과했습니다.
 
-**별도 통신 시험**　Linux에서 1분간 메시지 60,000건을 보내고 TCP 연결이 끊긴 동안 100건을 더 발행했습니다. 복구 후 게이트웨이 수신 기록에서 **고유 ID 60,100건, 누락 0건, 중복 0건**을 확인했습니다. 측정 범위는 시험용 브로커부터 게이트웨이 수신부까지입니다. 실제 PLC와 Windows 화면을 포함한 장시간 부하 시험은 남아 있습니다.
+**별도 통신 시험**　AI 도구를 활용해 재연결 코드와 장애 시험을 추가했습니다. Linux에서 1분간 메시지 60,000건을 보내고 TCP 연결이 끊긴 동안 100건을 더 발행했습니다. 복구 후 [게이트웨이 수신 기록](https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-result-60000.json)에서 **고유 ID 60,100건, 누락 0건, 중복 0건**을 확인했습니다. 측정 범위는 시험용 브로커부터 게이트웨이 수신부까지입니다. 실제 PLC와 Windows 화면을 포함한 장시간 부하 시험은 남아 있습니다.
 
 <details>
 <summary>수집 경로와 재연결 시험 기록</summary>
@@ -283,4 +283,4 @@ PLC 갱신 주기를 바꿔도 같은 구간에서 멈췄습니다. 가상 설�
 
 ## Contact
 
-**엄유준 · Yoojun Eom**　 /　 [pom159753@gmail.com](mailto:pom159753@gmail.com)　 /　 [GitHub](https://github.com/EddieEom)　 /　 [메인 프로필로 돌아가기](README.md)
+**엄유준 · Yujun Eom**　 /　 [pom159753@gmail.com](mailto:pom159753@gmail.com)　 /　 [GitHub](https://github.com/EddieEom)　 /　 [메인 프로필로 돌아가기](README.md)

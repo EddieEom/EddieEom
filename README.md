@@ -7,6 +7,8 @@
 
 요즘은 **통신 프로그래밍**을 깊이 공부하고 있습니다. 사이드 프로젝트로는 **AI 직원들이 함께 일하는 가상 회사**를 구축하고 있습니다.
 
+<img src="assets/core-tech.svg" width="100%" alt="C# · .NET, Python, FastAPI, MQTT, Modbus/TCP, SQL Server">
+
 ## Projects
 
 <p align="center">
@@ -19,6 +21,14 @@
 HMI와 서버, PLC 시뮬레이터를 연결한 가상 프레스가 같은 구간에서 자꾸 멈췄습니다. PLC 갱신 주기를 바꿔도 증상이 같아 가상 설비의 **Python 스크립트에 시간을 재는 코드를 추가했습니다.** MQTT로 생산 데이터를 보낼 때마다 외부 프로그램이 종료될 때까지 기다리는 구간이 있었습니다.
 
 AI에 증상과 로그를 전달해 수정안을 받았습니다. **발행 프로세스를 재사용하도록 바꾼 뒤 같은 조건에서 다시 돌렸고, 프레스가 멈추던 구간을 통과했습니다.**
+
+**MQTT 연결 복구 시험**　·　Linux 시험용 브로커 → 게이트웨이 수신부
+
+| 1분간 발행 | 단절 중 추가 발행 | 복구 후 고유 ID | 누락 | 중복 |
+| ---: | ---: | ---: | ---: | ---: |
+| 60,000건 | 100건 | **60,100건** | **0건** | **0건** |
+
+AI 도구를 활용해 재연결 코드와 장애 시험을 추가했습니다. [이번 시험](https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-result-60000.json)에는 실제 PLC, DB, Windows 화면이 포함되지 않았습니다.
 
 [시연 영상](https://github.com/EddieEom/MES-System/blob/main/docs/media/hmi-gemini-demo.mp4) · [MQTT 복구 시험](https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-reliability.md) · [AI와 나눈 역할](https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-reliability.md#llm-활용과-본인-역할)　 /　 2026 교내 캡스톤 경진대회 동상
 
