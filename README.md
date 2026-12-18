@@ -1,4 +1,4 @@
-<img src="assets/busan-night.svg" width="100%" alt="Eddie Eom · 부산 야경과 설비 모니터, 흰 강아지 — Systems, Automation, AI">
+<img src="assets/busan-night.svg" width="100%" alt="엄유준 · 부산 야경과 설비 모니터, 흰 강아지 — Systems, Automation, AI">
 
 <p align="center"><strong>엄유준 · Yujun Eom</strong></p>
 <p align="center"><a href="#projects">대표 작업</a>　·　<a href="#ai-company-lab">AI 회사</a>　·　<a href="#field-notes">연구 노트</a>　·　<a href="#archive">작업 모음</a>　·　<a href="PORTFOLIO.md">이력과 포트폴리오 ↗</a></p>
