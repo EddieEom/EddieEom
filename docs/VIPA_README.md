@@ -2,6 +2,10 @@
 
 **팀원이 구현한 Flutter 앱에 인증·학습 기록·AI 회화 기능을 제공하는 백엔드를 개발했습니다.**
 
+**2026.03 – 2026.06 · 한국폴리텍대학 · 팀장 / 백엔드 담당 · 3명 → 2명**
+
+디자인·프론트엔드·백엔드 각 1명으로 시작했으며, 팀원 1명이 조기취업하여 2명으로 진행했습니다. 프론트엔드 담당자가 디자인을 함께 맡았고 저는 팀장과 백엔드 개발을 맡아 프론트엔드와 백엔드 간 연동도 지원했습니다.
+
 Python · FastAPI · PostgreSQL · SQLAlchemy · AI API · Hugging Face · Render · Supabase
 
 <table><tr><td><img src="https://raw.githubusercontent.com/EddieEom/EddieEom/main/assets/screenshots/vipa-test.jpg" alt="팀 앱의 레벨 테스트 화면" width="250"/></td><td><img src="https://raw.githubusercontent.com/EddieEom/EddieEom/main/assets/screenshots/vipa-conversation.jpg" alt="팀 앱의 회화 화면" width="250"/></td></tr></table>
@@ -11,12 +15,21 @@ Python · FastAPI · PostgreSQL · SQLAlchemy · AI API · Hugging Face · Rende
 | 구분 | 내용 |
 | --- | --- |
 | 담당 기능 | DB 설계, FastAPI 백엔드, 인증·학습 기록·회화 API, AI 연동 |
-| 추가 참여 | Flutter 초기 구조 구성 |
-| 팀원 구현 | UI·프론트엔드 |
+| 추가 참여 | Flutter 초기 구조 구성, 프론트엔드·백엔드 연동 지원 |
+| 팀원 구현 | UI 디자인·프론트엔드 |
 | 외부 서비스 | Render 배포, Supabase 연동 |
 | 데이터 준비 | AI Hub 구어체 데이터의 영어 문장을 Hugging Face CEFR 모델로 분류 |
 
 [Flutter 저장소](https://github.com/VipaForENG/Vipa_frontend)
+
+## 설계 과제와 해결 (STAR)
+
+**반복 레벨 평가에서 최신 등급과 과거 기록을 함께 관리하기**
+
+- **상황(S):** 사용자는 레벨 테스트를 여러 번 수행할 수 있으며 이후 회화는 현재 평가 등급을 기준으로 진행합니다.
+- **과제(T):** 최신 등급을 회화 요청에 전달하면서 이전 시험과 분석 결과를 사용자 이력으로 조회할 수 있어야 했습니다.
+- **행동(A):** 현재 등급과 시험 회차별 분석을 구분해 저장하고, 대화는 세션과 턴으로 분리했습니다. AI 응답을 구조화하고 프론트엔드 요청·응답 형식을 맞추었습니다.
+- **결과(R):** 실제 앱과 서버를 연결해 레벨 테스트, 결과 저장, 맞춤 회화 시나리오 생성, 대화까지의 학습 흐름을 확인했습니다.
 
 ## 개발하면서 고민한 점
 
