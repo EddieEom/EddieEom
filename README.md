@@ -1,26 +1,34 @@
+# 엄유준 · Yujun Eom
+
+**제조 현장 경험을 갖춘 산업용 소프트웨어 엔지니어**
+
+LG이노텍과 CJ제일제당에서 생산 설비를 운전한 경험을 바탕으로 PLC 제어, 산업용 통신 및 설비 모니터링 프로그램을 개발하고 있습니다.
+
+**제조 현장 경력 1년 1개월** · **정보처리산업기사 최종합격** (2026.12) · **2026 교내 캡스톤 경진대회 동상**  
+한국폴리텍대학 부산캠퍼스 소프트웨어융합과 · **4.02 / 4.5** · 2027.02 졸업 예정
+
+**대표 프로젝트:** [디지털 트윈 기반 프레스 공정 제어](https://github.com/EddieEom/MES-System) · [산업용 온도 모니터링](https://github.com/EddieEom/Temperature_ModBus)
+
+[상세 이력 및 포트폴리오 ↗](PORTFOLIO.md) · [대표 작업](#projects) · [AI 회사](#ai-company-lab) · [연구 노트](#field-notes) · [작업 모음](#archive)
+
 <img src="assets/busan-night.svg" width="100%" alt="엄유준 · 부산 야경과 설비 모니터, 흰 강아지 — Systems, Automation, AI">
-
-<p align="center"><strong>엄유준 · Yujun Eom</strong></p>
-<p align="center"><a href="#projects">대표 작업</a>　·　<a href="#ai-company-lab">AI 회사</a>　·　<a href="#field-notes">연구 노트</a>　·　<a href="#archive">작업 모음</a>　·　<a href="PORTFOLIO.md">이력과 포트폴리오 ↗</a></p>
-
-**정보처리산업기사 최종합격 (2026.12)** · 한국폴리텍대학 부산캠퍼스 소프트웨어융합과
-
-요즘은 **통신 프로그래밍**을 깊이 공부하고 있습니다. 사이드 프로젝트로는 PaperClip을 Fork하여 **AI 직원들이 함께 일하는 가상 회사**를 구축하고 있습니다.
 
 <img src="assets/core-tech.svg" width="100%" alt="C# · .NET, Python, FastAPI, MQTT, Modbus/TCP, SQL Server">
 
 ## Projects
 
-<p align="center">
-<a href="https://github.com/EddieEom/MES-System"><img src="assets/press.svg" width="49%" alt="Digital Twin MES · 가상 프레스 제어"></a>
-<a href="https://github.com/EddieEom/Temperature_ModBus"><img src="assets/sensor.svg" width="49%" alt="Temperature Monitor · 알람 확인 후 19초 뒤 정상 복귀"></a>
-</p>
+### 01　[Digital Twin MES](https://github.com/EddieEom/MES-System) · 가상 프레스 공정 제어 및 생산 관리
 
-### 01　[Digital Twin MES](https://github.com/EddieEom/MES-System) · 같은 지점에서 멈추던 프레스
+<a href="https://github.com/EddieEom/MES-System/blob/main/docs/media/hmi-gemini-demo.mp4"><img src="assets/screenshots/mes-hmi.jpg" width="100%" alt="작업지시·생산수량·설비 상태·알람을 표시하는 프레스 HMI · 시연 영상 열기"></a>
 
-HMI와 서버, PLC 시뮬레이터를 연결한 가상 프레스가 같은 구간에서 자꾸 멈췄습니다. PLC 갱신 주기를 바꿔도 증상이 같아 가상 설비의 **Python 스크립트에 시간을 재는 코드를 추가했습니다.** MQTT로 생산 데이터를 보낼 때마다 외부 프로그램이 종료될 때까지 기다리는 구간이 있었습니다.
+**C# · WinForms · ASP.NET Core · Python · MQTT · SignalR · MX Component · MSSQL**
 
-AI에 증상과 로그를 전달해 수정안을 받았습니다. **발행 프로세스를 재사용하도록 바꾼 뒤 같은 조건에서 다시 돌렸고, 프레스가 멈추던 구간을 통과했습니다.** 현장 작업지시를 참고한 5개 LOT·300EA 가상 생산 시험에서도 화면·서버 로그·DB 기록을 직접 대조했습니다. [시험 범위와 본인 역할](https://github.com/EddieEom/MES-System/blob/main/docs/project-ownership-and-communication.md)
+- **구현:** HMI에서 시작·정지·알람 초기화 명령을 서버와 Gateway로 전달하고, PLC 시뮬레이터의 M 디바이스(M0·M1·M2)를 제어했습니다. 작업지시·LOT·생산수량·수율을 HMI에서 관리하고 조회합니다.
+- **문제와 원인 분석:** 제품 이동 시 가상 설비가 반복적으로 멈췄습니다. PLC 갱신 주기를 변경해도 해결되지 않아 Python 발행 함수의 실행 시간을 측정했고, MQTT 메시지마다 외부 발행 프로그램을 실행하고 종료를 기다리는 구간에서 약 5초의 지연을 확인했습니다.
+- **해결:** AI에 증상과 로그를 전달해 수정안을 검토하고, 발행 프로세스를 유지·재사용하도록 변경했습니다. Python 발행 호출에 걸린 시간을 밀리초 단위로 단축하고 멈추던 공정 구간을 통과하는 것을 확인했습니다.
+- **검증:** 개발 당시 5개 LOT·300EA를 가상 생산하며 HMI 생산수량·서버 로그·MSSQL 데이터를 직접 대조하여 불일치가 없음을 확인했습니다. 300EA 전량의 원본 로그는 현재 공개 저장소에 별도로 첨부되지 않았습니다.
+
+[시험 범위와 본인 역할](https://github.com/EddieEom/MES-System/blob/main/docs/project-ownership-and-communication.md) · [문제 해결 및 측정 기록](https://github.com/EddieEom/MES-System#설비-제어-및-mqtt-발행-지연-문제-해결)
 
 **MQTT 연결 복구 시험**　·　Linux 시험용 브로커 → 게이트웨이 수신부
 
@@ -33,28 +41,24 @@ AI 도구를 활용해 재연결 코드와 장애 시험을 추가했습니다. 
 [시연 영상](https://github.com/EddieEom/MES-System/blob/main/docs/media/hmi-gemini-demo.mp4) · [MQTT 복구 시험](https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-reliability.md) · [AI와 나눈 역할](https://github.com/EddieEom/MES-System/blob/main/docs/validation/mqtt-reliability.md#llm-활용과-본인-역할)　 /　 2026 교내 캡스톤 경진대회 동상
 
 <details>
-<summary>생산 관리 화면과 데이터 수집 경로</summary>
-
-<a href="https://github.com/EddieEom/MES-System/blob/main/docs/media/hmi-gemini-demo.mp4"><img src="assets/screenshots/mes-hmi.jpg" width="100%" alt="프레스 생산 관리 화면 · 시연 영상 열기"></a>
+<summary>데이터 수집 경로</summary>
 
 <a href="https://github.com/EddieEom/MES-System"><img src="assets/mes-flow.svg" width="100%" alt="가상 프레스 생산 이벤트 수집 경로 · Gemini → MQTT → Gateway → API → SQL Server"></a>
 
 </details>
 
-### 02　[Temperature Monitor](https://github.com/EddieEom/Temperature_ModBus) · 알람을 확인한 뒤 19초
+### 02　[Temperature Monitor](https://github.com/EddieEom/Temperature_ModBus) · 산업용 온도 모니터링 및 고온 알림
 
-작업자가 19번 알람을 확인한 시각은 **16:08:00**, 온도가 정상 범위로 돌아온 시각은 **16:08:19**였습니다. 확인 버튼을 누른 순간과 설비가 복귀한 순간을 구분할 수 있도록 두 시각을 따로 저장했습니다.
+<a href="https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/verification.md"><img src="https://raw.githubusercontent.com/EddieEom/Temperature_ModBus/main/docs/images/monitoring/high-temperature-count.png" width="100%" alt="SIG-5560 실시간 온도 그래프와 고온 판정 · 실장비 시험 기록 열기"></a>
 
-처음에는 AI가 제안한 학교 스위치 연결 방식으로 장비를 찾지 못했습니다. spFinder와 ipconfig로 확인한 후 공유기 연결 방식으로 변경하고 실제 장비의 IP를 식별해 통신했습니다. 실제 센서에 열을 가해 고온 알람을 시험하고, 알람 세 건의 시각과 온도를 화면, SQL 이력, 카카오톡 메시지에서 대조했습니다. 통신 단절은 TCP 연결 상태를 기준으로 따로 시험했습니다.
+**C# · WinForms · Modbus/TCP · SIG-5560 · PT100 · MSSQL · 카카오톡 API**
+
+- **구현:** 실제 산업용 온도센서에서 데이터를 수집해 실시간 그래프에 표시하고, 80℃ 이상 연속 3회 수신 시 고온 알람을 표시합니다. 알람 이력과 카카오톡 발송 결과를 저장합니다.
+- **문제와 원인 분석:** 학교 스위치를 이용한 초기 연결 방식에서는 장비 IP 검색과 TCP 연결에 실패했습니다. spFinder와 ipconfig로 점검해 노트북의 169.254 대역 주소를 확인했습니다.
+- **해결:** AI가 제안한 초기 방식을 그대로 유지하지 않고, 계측기를 공유기에 직접 연결해 DHCP 목록에서 실제 IP를 식별한 뒤 Modbus/TCP 통신에 성공했습니다.
+- **검증:** 실장비에서 25.0℃ 수신을 확인하고, 세 건의 고온 알람 발생 온도·시각을 화면과 SQL 이력, 카카오톡에서 대조했습니다. 작업자 확인과 실제 정상 복귀를 구분해 기록했으며, 19번 알람에서는 두 시각 사이에 19초 차이가 있었습니다.
 
 [실장비 검증 기록](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/verification.md) · [문제 해결 과정](https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/troubleshooting.md)
-
-<details>
-<summary>실시간 온도 그래프와 고온 알람 화면</summary>
-
-<a href="https://github.com/EddieEom/Temperature_ModBus/blob/main/docs/verification.md"><img src="https://raw.githubusercontent.com/EddieEom/Temperature_ModBus/main/docs/images/monitoring/high-temperature-count.png" width="100%" alt="SIG-5560 실시간 온도 그래프 · 실장비 시험 기록 열기"></a>
-
-</details>
 
 <p align="center">
 <a href="docs/HelloWorld.md"><img src="assets/projects/club.svg" width="49%" alt="HelloWorld 동아리 플랫폼"></a>
