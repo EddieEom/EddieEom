@@ -106,9 +106,10 @@ AI 도구를 활용해 재연결 코드와 장애 시험을 추가했습니다. 
 
 **구축 중　·　회사 업무를 어디까지 AI에 맡길 수 있을까?**
 
-오픈소스 [Paperclip](https://github.com/EddieEom/paperclip)과 [Paperclip Office](https://github.com/EddieEom/paperclip-office)를 로컬에서 연결했습니다. 테스트용 AI 직원에게 일을 배정하고 가상 사무실에 담당 업무가 표시되는 것까지 확인했습니다.
+오픈소스 [Paperclip](https://github.com/EddieEom/paperclip)과 [Paperclip Office](https://github.com/EddieEom/paperclip-office)를 로컬에서 연결해보았습니다. 테스트용 AI 직원에게 일을 배정하고 가상 사무실에 담당 업무가 표시되는 것까지 확인했습니다.
 
 지금은 사람이 승인해야 하는 작업을 AI 직원이 **승인 전까지 보류하는지** 시험하고 있습니다.
+주 목적은 AI를 활용하여 어디까지 구현이 가능한지 테스트하기 위함입니다.
 
 <details>
 <summary>가상 사무실과 업무 배정 화면 · 오픈소스 원본 데모</summary>
@@ -126,7 +127,7 @@ AI 도구를 활용해 재연결 코드와 장애 시험을 추가했습니다. 
 
 <a href="https://github.com/EddieEom/AI-Study-Notes"><img src="assets/notes-wave.svg" width="100%" alt="AI Study Notes · 의식과 자아, 지능과 책임에 관한 글 모음"></a>
 
-[AI Study Notes](https://github.com/EddieEom/AI-Study-Notes)에 지능과 의식, 인간의 결정권에 관한 생각을 씁니다. 논문에서 확인한 결과와 그 너머를 상상해 본 이야기를 구분해 적습니다.
+[AI Study Notes](https://github.com/EddieEom/AI-Study-Notes)에 지능과 의식, 인간의 결정권에 관한 생각을 씁니다. 논문에서 확인한 결과와 그 너머를 상상해 본 이야기를 구분해서 적어보았습니다.
 
 - [이해하는 듯한 행동과 주관적인 경험을 구분할 수 있을까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/consciousness-self-and-responsibility.md)
 - [AI가 스스로 개선되면 다음 개선에 드는 시간도 줄어들까?](https://github.com/EddieEom/AI-Study-Notes/blob/main/notes/recursive-self-improvement-and-civilization.md)
