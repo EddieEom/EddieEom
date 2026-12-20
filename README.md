@@ -9,7 +9,7 @@ LG이노텍과 CJ제일제당에서 생산 설비를 운전한 경험을 바탕�
 
 **대표 프로젝트:** [디지털 트윈 기반 프레스 공정 제어](https://github.com/EddieEom/MES-System) · [산업용 온도 모니터링](https://github.com/EddieEom/Temperature_ModBus)
 
-[상세 이력 및 포트폴리오 ↗](PORTFOLIO.md) · [대표 작업](#projects) · [AI 회사](#ai-company-lab) · [연구 노트](#field-notes) · [작업 모음](#archive)
+[상세 이력 및 포트폴리오 ↗](PORTFOLIO.md) · [대표 작업](#projects) · [연구 노트](#field-notes) · [작업 모음](#archive)
 
 <img src="assets/busan-night.svg" width="100%" alt="엄유준 · 부산 야경과 설비 모니터, 흰 강아지 — Systems, Automation, AI">
 
@@ -99,31 +99,6 @@ AI 도구를 활용해 재연결 코드와 장애 시험을 추가했습니다. 
 <p align="center">
 <a href="assets/screenshots/vipa-categories.png"><img src="assets/screenshots/vipa-categories.png" width="80%" alt="VIPA 백엔드에서 조회한 회화 상황 카테고리 8개"></a>
 </p>
-
-</details>
-
-## AI Company Lab
-
-<p align="center">
-<a href="https://github.com/EddieEom/paperclip"><img src="assets/agents.svg" width="55%" alt="AI 회사 구축 중 · 역할 분담, 업무 배정, 사람의 승인"></a>
-</p>
-
-**구축 중　·　회사 업무를 어디까지 AI에 맡길 수 있을까?**
-
-오픈소스 [Paperclip](https://github.com/EddieEom/paperclip)과 [Paperclip Office](https://github.com/EddieEom/paperclip-office)를 로컬에서 연결해보았습니다. 테스트용 AI 직원에게 일을 배정하고 가상 사무실에 담당 업무가 표시되는 것까지 확인했습니다.
-
-지금은 사람이 승인해야 하는 작업을 AI 직원이 **승인 전까지 보류하는지** 시험하고 있습니다.
-주 목적은 AI를 활용하여 어디까지 구현이 가능한지 테스트하기 위함입니다.
-
-<details>
-<summary>가상 사무실과 업무 배정 화면 · 오픈소스 원본 데모</summary>
-
-<p align="center">
-<a href="https://raw.githubusercontent.com/EddieEom/paperclip/master/doc/assets/pap-3368/desktop-planning-detail.png"><img src="https://raw.githubusercontent.com/EddieEom/paperclip/master/doc/assets/pap-3368/desktop-planning-detail.png" width="49%" alt="Paperclip 원본의 작업 계획 상세 화면"></a>
-<a href="https://raw.githubusercontent.com/EddieEom/paperclip-office/main/docs/screenshots/office.png"><img src="https://raw.githubusercontent.com/EddieEom/paperclip-office/main/docs/screenshots/office.png" width="49%" alt="Paperclip Office 원본의 픽셀 사무실 데모"></a>
-</p>
-
-*위 두 이미지는 포크한 [Paperclip](https://github.com/paperclipai/paperclip)과 [Paperclip Office](https://github.com/Kshitijm7/paperclip-office) 원본 프로젝트의 공개 데모입니다.*
 
 </details>
 
