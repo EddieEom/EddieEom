@@ -239,7 +239,7 @@ AI Hub 영어 문장은 기존 Hugging Face 모델을 이용해 CEFR A1~C2 수�
 | 데이터 | SQL Server 저장 프로시저로 반복 쿼리 재사용 · 오류 이력 조회와 갱신에 DB 트랜잭션 적용 · PostgreSQL 학습 이력 설계 · ADO.NET, EF Core, JPA, SQLAlchemy로 데이터 접근 |
 | 웹·모바일 | Vue와 TypeScript로 통계 표시 · Thymeleaf와 JavaScript로 관리 화면 구성 · Flutter 앱 실습과 서버 연동 |
 | 개발·운영 환경 | Git과 GitHub로 변경 관리 · Docker로 SQL Server 실행 · Linux/WSL과 SSH로 서버 접속 · Swagger로 API 확인 · Render와 Cloudflare Pages 배포 |
-| AI 활용 | LLM API와 MCP 연동 · Hugging Face 모델로 문장 분류 · LLaMA 추가 학습 실험 · AI 에이전트 업무 배정 실험 |
+| AI 활용 | LLM API와 MCP 연동 · Hugging Face 모델로 문장 분류 · LLaMA 추가 학습 실험 |
 
 
 ### AI와 작업한 방식
@@ -342,30 +342,8 @@ AI Hub 영어 문장은 기존 Hugging Face 모델을 이용해 CEFR A1~C2 수�
 
 | 프로젝트 | 개발 기간 | 역할 및 범위 |
 | --- | --- | --- |
-| [AI Company Lab](https://github.com/EddieEom/paperclip) | 2026.12 – 현재 | 오픈소스 구축 및 승인 제어 검증 |
 | [Sadie](https://github.com/EddieEom/Sadie-backend) | 2026.03 – 04 | Python 백엔드·AI 대화 및 기존 모델 추가 학습 실험 |
 | [MindBuilder](https://github.com/EddieEom/MindBuilder) | 2026.07 – 09 | Python·Flutter 사용자 기록 기반 활동 추천 |
-
-### AI Company Lab · 구축 중
-
-**2026.12 – 현재 · 개인 프로젝트 · TypeScript · Node.js · PostgreSQL**
-
-**회사 업무를 어디까지 AI에 맡길 수 있을까?** 오픈소스 [Paperclip](https://github.com/EddieEom/paperclip)과 [Paperclip Office](https://github.com/EddieEom/paperclip-office)를 포크해 로컬에서 연결하고, AI 직원이 스스로 처리할 수 있는 일과 사람의 승인이 필요한 일을 구분하는 실험을 진행하고 있습니다.
-
-- **확인한 동작**　테스트용 AI 직원에게 업무를 배정하고 가상 사무실에서 담당 업무를 확인했습니다.
-- **진행 중**　승인이 필요한 업무가 실제로 승인 전까지 실행되지 않는지 확인하고 있습니다.
-
-<details>
-<summary>Paperclip과 Office의 공개 데모 보기</summary>
-
-<p align="center">
-<a href="https://raw.githubusercontent.com/EddieEom/paperclip/master/doc/assets/pap-3368/desktop-planning-detail.png"><img src="https://raw.githubusercontent.com/EddieEom/paperclip/master/doc/assets/pap-3368/desktop-planning-detail.png" width="44%" alt="Paperclip 원본의 작업 계획 상세 화면"></a>
-<a href="https://raw.githubusercontent.com/EddieEom/paperclip-office/main/docs/screenshots/office.png"><img src="https://raw.githubusercontent.com/EddieEom/paperclip-office/main/docs/screenshots/office.png" width="44%" alt="Paperclip Office 원본의 픽셀 사무실 데모"></a>
-</p>
-
-위 이미지는 두 오픈소스 원본 프로젝트에서 제공하는 데모입니다.
-
-</details>
 
 <details>
 <summary><strong>Sadie</strong>　2026.03 – 04 · AI 대화 앱 및 모델 추가 학습 실험</summary>
